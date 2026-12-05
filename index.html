@@ -109,9 +109,9 @@
 .jet-plot{margin-top:16px;padding:21px 24px}.jet-plot-head{max-width:780px}.jet-plot-head h3{margin:8px 0;font-size:22px}.jet-plot-head p{font-size:14px;color:var(--muted);line-height:1.65}
 .jet-plot img{display:block;width:100%;max-width:1040px;margin:12px auto 0;border-radius:14px;background:#0a1c30}.jet-chart-source{font-size:12px;line-height:1.65;color:var(--sub);margin:14px 0 0}
 .jet-chart-source a,.italy-credits a{color:var(--cyan)}.tokamak-gallery{margin-top:18px}
-.italy-banner{width:100%;margin:2px 0 55px;border:1px solid rgba(255,199,132,.35);border-radius:23px;background:radial-gradient(circle at 78% 25%,rgba(244,178,98,.19),transparent 40%),linear-gradient(130deg,#142c40,#0c2338 60%,#122938);padding:30px 35px;color:var(--ink);display:flex;gap:30px;align-items:center;text-align:left;justify-content:space-between;box-shadow:var(--shadow);transition:transform .2s,border-color .2s}
+.italy-banner{grid-column:1/-1;width:100%;margin:2px 0 55px;border:1px solid rgba(255,199,132,.35);border-radius:23px;background:radial-gradient(circle at 90% 50%,rgba(244,178,98,.11),transparent 43%),linear-gradient(130deg,#142c40,#0c2338 60%,#122938);padding:32px 38px;color:var(--ink);display:flex;gap:28px;align-items:center;text-align:left;justify-content:space-between;box-shadow:var(--shadow);transition:transform .2s,border-color .2s}
 .italy-banner:hover{transform:translateY(-3px);border-color:#ffe0b0}.italy-banner-copy h3{font-size:clamp(28px,3vw,39px);letter-spacing:-.04em;margin:12px 0}.italy-banner-copy p{font-size:14px;line-height:1.7;color:var(--muted);max-width:690px;margin:0 0 19px}
-.italy-banner-go{font-size:14px;font-weight:800;color:#ffd9a1}.italy-banner-mark{flex:0 0 232px;display:grid;grid-template-columns:1fr 1fr;gap:11px}.italy-banner-mark span{border:1px solid rgba(255,215,152,.25);border-radius:12px;background:rgba(255,224,171,.08);text-align:center;padding:18px 4px;font-size:13px;font-weight:850;color:#ffd9ad}
+.italy-banner-go{font-size:14px;font-weight:800;color:#ffd9a1}.italy-banner-copy{flex:1;min-width:0}.italy-banner-arrow{flex:none;font-size:clamp(34px,4vw,54px);line-height:1;color:#ffd9a1;font-weight:300;opacity:.85;transition:transform .2s,opacity .2s}.italy-banner:hover .italy-banner-arrow{transform:translateX(7px);opacity:1}.italy-banner:focus-visible{outline:2px solid #ffd9a1;outline-offset:3px}
 .italy-chapter{padding-bottom:40px}.italy-intro{display:grid;grid-template-columns:1fr minmax(190px,255px);gap:30px;padding:28px 30px;margin-bottom:18px;align-items:center}.italy-intro h2{margin:8px 0 15px;font-size:clamp(24px,3vw,34px);line-height:1.13}.italy-intro p{margin:0;max-width:780px;color:var(--muted);line-height:1.7;font-size:15px}
 .italy-map-note{background:rgba(97,222,228,.055);padding:20px;border-radius:14px;border:1px solid rgba(98,230,236,.17);color:#e8faff;font-size:16px;font-weight:850;letter-spacing:.03em}
 .italy-map-note span,.italy-map-note small{display:block;color:var(--muted);font-size:11px;font-weight:550;letter-spacing:0;line-height:1.5;margin-top:7px}.italy-map-note small{margin-top:15px;color:#ffce96}
@@ -125,7 +125,7 @@
 .italy-finale h2{font-size:clamp(26px,3vw,37px);letter-spacing:-.04em;margin:12px 0}.italy-finale p{max-width:730px;margin:0 auto 15px;color:var(--muted);line-height:1.65;font-size:15px}
 .italy-route{display:flex;justify-content:center;align-items:center;gap:17px;flex-wrap:wrap;margin:24px auto}.italy-route span{border-radius:11px;padding:12px 20px;border:1px solid rgba(128,244,190,.25);background:rgba(117,235,174,.07);font-weight:850;color:#b9ffdd}.italy-route i{font-style:normal;color:var(--cyan);font-size:22px}.italy-finale .italy-route-note{font-size:12px;color:#87abb7;margin:16px auto 0}
 .italy-credits{font-size:11px;line-height:1.7;color:var(--sub);margin:18px 4px 10px}
-@media (max-width:800px){.jet-showcase,.italy-intro,.italy-cards{grid-template-columns:1fr}.italy-map-note{max-width:none}.jet-photo img{max-height:300px}.italy-banner-mark{display:none}.italy-banner{padding:25px}.jet-plot{padding:15px}.italy-card-media{height:270px}}
+@media (max-width:800px){.jet-showcase,.italy-intro,.italy-cards{grid-template-columns:1fr}.italy-map-note{max-width:none}.jet-photo img{max-height:300px}.italy-banner-arrow{font-size:32px}.italy-banner{padding:25px}.jet-plot{padding:15px}.italy-card-media{height:270px}}
 @media(max-width:500px){.italy-intro{padding:20px}.italy-card-body{padding:19px}.italy-card-body p{min-height:0}.italy-finale{padding:20px}.italy-route{gap:7px}.italy-route span{padding:8px 10px;font-size:12px}.jet-stats{grid-template-columns:1fr 1fr}.jet-stats b{font-size:15px}.jet-big{font-size:77px}}
 
   .author-credit{margin:20px 0 0;font-size:12px;line-height:1.55;letter-spacing:.025em;color:var(--sub)}.author-credit strong{font-weight:650;color:#bbd7e2}
@@ -254,6 +254,49 @@
     @media(max-width:980px){.coulomb-layout{grid-template-columns:1fr}.coulomb-controls{display:grid;grid-template-columns:1fr 1fr;align-items:start}.coulomb-controls h3{grid-column:1/-1}.coulomb-result{grid-column:1/-1}.coulomb-replay{align-self:end}}
     @media(max-width:640px){.coulomb-bridge{padding:18px 13px}.coulomb-head{display:block}.coulomb-tag{display:inline-flex;margin-top:12px}.coulomb-controls{display:flex;padding:16px}.coulomb-foot{grid-template-columns:1fr}.coulomb-canvas-legend{flex-wrap:wrap;font-size:10px}}
 
+
+    /* V28 — Tre meccanismi per il riscaldamento: schede autonome, senza asset esterni. */
+    .heat-intro{margin:4px 0 22px;padding:25px 29px;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(260px,.65fr);gap:24px;align-items:center;background:linear-gradient(110deg,#10293f,#13263f 55%,#1e2945);border:1px solid rgba(111,220,238,.23)}
+    .heat-intro h2{font-size:clamp(23px,2.8vw,36px);line-height:1.16;margin:9px 0 10px;letter-spacing:-.03em}
+    .heat-intro p,.heat-card p{color:var(--muted);line-height:1.62;font-size:14px;margin:8px 0}
+    .heat-intro-route{display:flex;flex-direction:column;gap:10px;color:#dceaf9;font-size:13px;font-weight:750}
+    .heat-intro-route div{border:1px solid rgba(185,216,241,.18);background:rgba(6,20,36,.34);border-radius:11px;padding:11px 13px}
+    .heat-intro-route b{color:#7de9ef;padding-right:10px}
+    .heat-card{margin:0 0 22px;padding:24px 25px;border:1px solid rgba(149,207,235,.18);background:linear-gradient(145deg,rgba(19,42,65,.93),rgba(9,26,45,.96));border-radius:21px}
+    .heat-card-head{display:flex;justify-content:space-between;gap:14px;align-items:flex-start;margin-bottom:14px;flex-wrap:wrap}
+    .heat-card-head h2{margin:4px 0 6px;font-size:clamp(21px,2.35vw,29px);line-height:1.17;letter-spacing:-.025em}
+    .heat-card-head p{margin:0;max-width:780px}
+    .heat-kicker{font-size:11px;color:#75e4ed;font-weight:850;letter-spacing:.13em}
+    .heat-button,.heat-mode{border:1px solid rgba(112,224,234,.33);background:rgba(36,76,98,.3);color:#effaff;border-radius:10px;padding:10px 17px;font-size:13px;font-weight:750;cursor:pointer;transition:background .15s,border-color .15s}
+    .heat-button[aria-pressed=true]{background:#5fe2e8;color:#082033;border-color:#5fe2e8}
+    .heat-modes{display:flex;gap:7px;flex-wrap:wrap}.heat-mode[aria-pressed=true]{background:#ffbc8b;color:#281529;border-color:#ffbc8b}
+    .heat-canvas{display:block;width:100%;height:auto;aspect-ratio:960/360;background:#071526;border:1px solid rgba(97,196,223,.24);border-radius:15px}
+    .heat-footnote{display:grid;grid-template-columns:minmax(0,1fr) minmax(220px,.45fr);gap:15px;margin-top:13px;align-items:center}
+    .heat-footnote p{margin:0;font-size:12px}.heat-formula{color:#fce4b2;font-weight:800;font-size:17px;letter-spacing:.025em;text-align:right}
+    .heat-transfer-steps{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:10px 0 4px;color:#b6d8e5;font-size:12px;font-weight:720}
+    .heat-transfer-steps span{background:rgba(32,69,88,.33);border:1px solid rgba(115,207,231,.24);border-radius:8px;padding:7px 10px}
+    .heat-transfer-steps b{color:#7de5e8}
+    .beam-divider{margin:12px 0 18px;padding:4px 1px 1px}.beam-divider h2{margin:6px 0 8px;font-size:clamp(21px,2.35vw,29px);letter-spacing:-.025em}.beam-divider p{color:var(--muted);font-size:14px;line-height:1.5;margin:0 0 3px}
+    #detail .heat-card .heat-button:focus-visible,#detail .heat-card .heat-mode:focus-visible{outline:3px solid #fff;outline-offset:3px}
+    @media(max-width:750px){.heat-intro{grid-template-columns:1fr;padding:20px}.heat-footnote{grid-template-columns:1fr}.heat-formula{text-align:left}.heat-card{padding:17px}.heat-card-head{display:block}.heat-canvas{min-height:180px}}
+
+  
+    /* V29: ingrandimento del trasferimento di energia del neutro veloce NBI. */
+    .nbi-zoom{padding:24px 26px;margin:6px 0 24px;background:linear-gradient(135deg,rgba(17,45,68,.97),rgba(10,25,45,.97));border:1px solid rgba(115,224,237,.25);border-radius:20px}
+    .nbi-zoom-head{display:flex;justify-content:space-between;align-items:flex-start;gap:15px;flex-wrap:wrap;margin-bottom:12px}
+    .nbi-zoom h3{margin:5px 0 6px;font-size:clamp(20px,2.1vw,27px);line-height:1.2;color:#ecf9ff}
+    .nbi-zoom p{color:#bad0df;margin:0;font-size:13px;line-height:1.6;max-width:760px}
+    .nbi-zoom .nbi-replay{white-space:nowrap;align-self:center;border:1px solid #68dfe9;background:rgba(38,101,117,.33);color:#eaffff;border-radius:11px;padding:12px 15px;font-size:13px;font-weight:800;cursor:pointer}
+    .nbi-zoom .nbi-replay:hover,.nbi-zoom .nbi-replay:focus-visible{background:rgba(70,170,184,.35);outline-offset:3px}
+    .nbi-timeline{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin:11px 0 12px}
+    .nbi-timeline span{display:flex;align-items:center;justify-content:center;text-align:center;min-height:36px;border:1px solid rgba(142,196,219,.17);background:rgba(10,28,47,.65);border-radius:9px;color:#90b3c9;font-weight:750;font-size:11px;padding:7px}
+    .nbi-timeline span.active{border-color:rgba(118,235,228,.66);color:#ebffff;background:rgba(26,104,121,.32)}
+    .nbi-microscope{display:block;width:100%;height:auto;aspect-ratio:960/340;background:#071726;border:1px solid rgba(112,202,223,.3);border-radius:13px}
+    .nbi-zoom-tail{display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-top:12px}
+    .nbi-zoom-tail strong{color:#ffe0a6;font-size:14px}
+    .nbi-zoom-tail .nbi-zoom-caption{font-size:11px;color:#9ebccd;max-width:715px}
+    @media(max-width:700px){.nbi-zoom{padding:16px 13px}.nbi-timeline span{font-size:9px;padding:6px 4px;min-height:38px}.nbi-zoom .nbi-replay{width:100%}.nbi-microscope{min-height:140px}}
+
   </style>
 </head>
 <body>
@@ -300,7 +343,7 @@
       {id:1,title:'Dalla materia al plasma',desc:'Che cosa succede agli atomi quando la temperatura aumenta?',slide:'26–27',theme:'#ffb18e',steps:[['Scalda un gas','Parti da atomi complessivamente neutri.'],['Libera gli elettroni','Con sufficiente energia, gli atomi possono ionizzarsi.'],['Osserva il plasma','Elettroni e ioni rispondono ai campi elettrici e magnetici.']]},
       {id:2,title:'Particelle e campo magnetico',desc:'Come una particella si avvolge attorno al campo e può riflettersi in uno specchio magnetico?',slide:'33–35',theme:'#62e6ec'},
       {id:3,title:'Confinamento toroidale',desc:'Come può il campo magnetico trattenere il plasma?',slide:'36',theme:'#a28bff',steps:[['Chiudi la geometria','Dalle linee di campo rettilinee alla configurazione toroidale.'],['Guida le particelle','Visualizza il moto lungo e attorno alle linee di campo.'],['Scopri la complessità','In una macchina reale servono opportuni campi e il controllo del plasma.']]},
-      {id:4,title:'Riscaldamento del plasma',desc:'Perché acceleriamo ioni e poi li trasformiamo in neutri?',slide:'37',theme:'#ffb18e',steps:[['Crea ioni negativi','Una sorgente produce particelle cariche.'],['Accelera e neutralizza','Un campo elettrico accelera gli ioni, che poi attraversano un neutralizzatore.'],['Inietta il fascio','Le particelle neutre penetrano nel campo e cedono energia al plasma.']]},
+      {id:4,title:'Riscaldamento del plasma',desc:'Corrente ohmica, onde elettromagnetiche e fasci di particelle neutre.',slide:'37',theme:'#ffb18e',steps:[['Riscalda con la corrente','Il plasma ha resistività finita: la corrente indotta dissipa energia.'],['Accoppia le onde','Microonde e radiofrequenze depositano energia negli elettroni o negli ioni.'],['Inietta un fascio neutro','I neutri penetrano, si ionizzano e le particelle veloci trasferiscono energia.']]},
       {id:5,title:'Dalla fusione all’elettricità',desc:'Dove vanno il combustibile e l’energia della reazione?',slide:'38',theme:'#9eeac0',steps:[['Alimenta il plasma','Introduci il combustibile e mantieni le condizioni di reazione.'],['Segui i prodotti','L’elio trasferisce energia al plasma; i neutroni raggiungono il mantello.'],['Chiudi i cicli','Il combustibile non consumato si recupera; il calore produce elettricità in una futura centrale.']]},
       {id:6,title:'Il problema energetico',desc:'Quanto serve al mondo? Da dove viene? Quali risorse occorrono per produrre 1 GW?',slide:'2–12',theme:'#f7c77f'},
       {id:7,title:'Fissione, fusione e difetto di massa',desc:'Due reazioni nucleari: come una piccola differenza di massa libera molta energia?',slide:'17',theme:'#c2adff'},
@@ -319,7 +362,7 @@
     const nuclearBanner=`<button type="button" class="nuclear-banner" data-open="7" aria-label="Apri la sezione Fissione, fusione e difetto di massa"><div class="nuclear-banner-copy"><span class="intro-tag">DOPO IL PROBLEMA ENERGETICO · LE REAZIONI NUCLEARI</span><h3>Da dove viene l’energia nucleare?</h3><p>Un nucleo pesante si divide, due nuclei leggeri si uniscono. Due animazioni e una bilancia virtuale per capire, senza formule complicate, il difetto di massa.</p><span class="open-nuclear">Confronta fissione e fusione →</span></div><div class="nuclear-banner-art" aria-hidden="true"><svg viewBox="0 0 300 160" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="ngrad"><stop stop-color="#ba9bff" stop-opacity=".32"/><stop offset="1" stop-color="#ba9bff" stop-opacity="0"/></radialGradient></defs><circle cx="150" cy="80" r="78" fill="url(#ngrad)"/><g fill="#f0aa8d" stroke="#593c58" stroke-width="1"><circle cx="65" cy="72" r="16"/><circle cx="88" cy="82" r="16"/><circle cx="75" cy="100" r="14"/></g><g fill="#7bcfe0" stroke="#2c526e" stroke-width="1"><circle cx="76" cy="60" r="16"/><circle cx="97" cy="63" r="14"/></g><path d="M118 82h58" stroke="#d7c6ff" stroke-width="2.5" stroke-dasharray="5 5"/><path d="m166 74 11 8-11 8" fill="none" stroke="#d7c6ff" stroke-width="3"/><g fill="#f0aa8d"><circle cx="212" cy="74" r="16"/><circle cx="231" cy="94" r="16"/></g><g fill="#7bcfe0"><circle cx="230" cy="64" r="16"/><circle cx="210" cy="95" r="16"/></g><circle cx="270" cy="43" r="7" fill="#7bcfe0"/><path d="M274 104l6-14 3 12 13-7-8 15 7 11-14-6-10 10 2-17z" fill="#ffe3a2"/></svg></div></button>`;
 
     const futureBanner=`<button type="button" class="future-banner" data-open="8" aria-label="Apri la sezione finale ITER e DEMO"><div class="future-banner-text"><span class="intro-tag">SEZIONE FINALE · IL FUTURO DELLA FUSIONE</span><h3>Da ITER alla centrale DEMO</h3><p>Un grande esperimento, gli obiettivi fisici e una linea del tempo che distingue le date di ITER dalla roadmap ancora indicativa di DEMO.</p><span class="future-banner-link">Esplora ITER e la timeline DEMO →</span></div><div class="future-banner-visual" aria-hidden="true"><img src="${siteImages.iter}" alt=""/></div></button>`;
-    const italyBanner=`<button type="button" class="italy-banner" data-open="9" aria-label="Apri la conclusione sulla fusione in Italia"><div class="italy-banner-copy"><span class="intro-tag">CONCLUSIONE · DA QUI PARTE LA VISITA</span><h3>La fusione in Italia</h3><p>RFX-mod2, SPIDER e MITICA a Padova; DTT a Frascati. Scopri cosa studiano, perché sono importanti e quali macchine vedremo tra poco.</p><span class="italy-banner-go">Scopri i quattro progetti →</span></div><div class="italy-banner-mark" aria-hidden="true"><span>RFX</span><span>SPIDER</span><span>MITICA</span><span>DTT</span></div></button>`;
+    const italyBanner=`<button type="button" class="italy-banner" data-open="9" aria-label="Apri la conclusione sulla fusione in Italia"><div class="italy-banner-copy"><span class="intro-tag">CONCLUSIONE · DA QUI PARTE LA VISITA</span><h3>La fusione in Italia</h3><p>RFX-mod2, SPIDER e MITICA a Padova; DTT a Frascati. Scopri cosa studiano, perché sono importanti e quali macchine vedremo tra poco.</p><span class="italy-banner-go">Scopri i quattro progetti →</span></div><span class="italy-banner-arrow" aria-hidden="true">→</span></button>`;
     cards.innerHTML=energyBanner+nuclearBanner+modules.filter(m=>m.id<=5).map(m=>`<button class="module-card" type="button" data-open="${m.id}" aria-label="Apri ${m.title}"><div class="art" style="color:${m.theme}">${icon(m.id)}</div><div class="module-copy"><div class="module-title">${m.title}</div><p class="module-desc">${m.desc}</p><div class="card-footer"><span class="pill live">Simulazione attiva</span><span class="arrow">↗</span></div></div></button>`).join('')+futureBanner+italyBanner;
     document.querySelectorAll('[data-home]').forEach(el=>el.addEventListener('click',showHome));
     document.querySelectorAll('[data-open]').forEach(el=>el.addEventListener('click',()=>showModule(+el.dataset.open)));
@@ -1240,19 +1283,278 @@ const plasmaExamplePhotos={"aurora":"data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAA
         <div class="group"><div class="form-label"><label for="beamEnergy">Energia del fascio</label><output id="beamEnergyVal">1,0 MeV</output></div><input id="beamEnergy" type="range" min="0.2" max="1" step="0.1" value="1"><div class="hint">Valore illustrativo. MITICA mira a fasci di deuterio da 1 MeV.</div></div>
         <div class="group"><div class="form-label">Prova in classe</div><button class="primary wide-action" id="beamDemo">Confronta carico / neutro</button><div class="hint">SPIDER studia la sorgente di ioni negativi; MITICA l'iniettore completo.</div></div>`;
       const metrics=`<div class="stat"><small>Sorgente</small><strong>D\u207b</strong></div><div class="stat"><small>Accelerazione</small><strong id="beamEStat">1,0 MeV</strong></div><div class="stat"><small>Iniezione</small><strong id="beamResult">Neutri</strong></div>`;
-      const ex=`<h3>Prima acceleriamo ioni. Poi li neutralizziamo.</h3><p>Gli ioni sono accelerati da campi elettrici. Attraversando il neutralizzatore, una parte del fascio diventa neutra e pu\u00f2 attraversare il campo magnetico senza subire la forza di Lorentz.</p><p>Nel plasma gli atomi veloci vengono ionizzati; i nuovi ioni veloci cedono energia mediante collisioni. I fasci reali hanno efficienze e perdite, qui omesse.</p>`;
+      const ex=`<h3>Prima acceleriamo ioni. Poi li neutralizziamo.</h3><p>Gli ioni sono accelerati da campi elettrici. Attraversando il neutralizzatore, una parte del fascio diventa neutra e pu\u00f2 attraversare il campo magnetico senza subire la forza di Lorentz.</p><p><b>Dentro il plasma</b> gli atomi D⁰ vengono ionizzati. Gli ioni D⁺ veloci ora risentono del campo magnetico e perdono progressivamente energia in numerose <b>interazioni coulombiane</b> con elettroni e ioni del plasma, che aumentano la loro agitazione termica.</p><p class="lab-caveat">Gli incontri luminosi disegnati sono un'illustrazione: il rallentamento reale dipende dall'effetto cumulativo di molti piccoli scambi di quantità di moto, non da urti fra sfere rigide. Le perdite del fascio sono omesse.</p>`;
       const q=`<h3>La domanda da fare ai ragazzi</h3><p>\u00abPerch\u00e9 acceleriamo particelle cariche se vogliamo iniettare particelle neutre?\u00bb</p><button class="ghost" id="beamReveal" type="button">Svela la risposta</button><div class="answer-result" id="beamAnswer">Prima un'ipotesi, poi mostra il percorso delle particelle.</div>`;
       detail.innerHTML=commonLab(m,controls,'beamCanvas','Dalla sorgente al plasma',metrics,ex,q,{legend:'D\u207b \u2192 acceleratore \u2192 neutralizzatore \u2192 D\u2070'});wireBack();
-      const model={mode:'neutral',energy:1,demo:0,auto:false,lastSwitch:0};const run=startExtra('beamCanvas',model,drawBeam);bindExtraCommon();
-      function sync(){document.querySelectorAll('[data-beam]').forEach(q=>q.setAttribute('aria-pressed',String(q.dataset.beam===model.mode)));let s=model.energy.toFixed(1).replace('.',',')+' MeV';document.getElementById('beamEnergyVal').textContent=s;document.getElementById('beamEStat').textContent=s;document.getElementById('beamResult').textContent=model.mode==='neutral'?'Neutri':'Carico';document.getElementById('extCaption').textContent=model.mode==='neutral'?'NEUTRI: NON DEVIATI DA B':'IONI: TRAIETTORIA DEVIATA DAL CAMPO'}
+       detail.querySelector('.lab-head').insertAdjacentHTML('afterend',`
+         <section class="panel heat-intro" aria-label="Introduzione ai tre metodi di riscaldamento">
+           <div><span class="heat-kicker">NON BASTA CONFINARE IL PLASMA</span><h2>Tre modi per trasferire energia alle particelle</h2><p>Per ottenere la fusione servono temperature molto elevate. In un tokamak possiamo riscaldare il plasma facendo circolare corrente, lanciando onde elettromagnetiche oppure iniettando atomi neutri veloci. Accendi i sistemi per osservare che cosa cambia.</p></div>
+           <div class="heat-intro-route"><div><b>01</b> Corrente elettrica → effetto Joule</div><div><b>02</b> Onde RF/microonde → risonanza</div><div><b>03</b> NBI → neutri veloci e scambi di energia</div></div>
+         </section>
+         <section class="heat-card" aria-labelledby="ohmTitle"><div class="heat-card-head"><div><span class="heat-kicker">01 · RISCALDAMENTO OHMICO</span><h2 id="ohmTitle">La corrente scalda il plasma</h2><p>La variazione del flusso magnetico nel solenoide centrale induce una corrente <b>toroidale Iₚ</b> nel plasma. Poiché la resistività è finita, una parte dell'energia elettrica diventa calore (effetto Joule).</p></div><button type="button" class="heat-button" id="ohmSwitch" aria-pressed="false">▶ Accendi Iₚ</button></div>
+           <canvas id="ohmicHeatCanvas" class="heat-canvas" width="960" height="360" role="img" aria-label="Vista dall'alto del tokamak: attivando la corrente indotta, frecce scorrono intorno al plasma e le particelle mostrano un'agitazione termica maggiore."></canvas>
+           <div class="heat-footnote"><p><b>Da ricordare:</b> nel plasma già caldo la resistività diminuisce; il solo riscaldamento ohmico non basta a raggiungere le temperature di fusione.</p><div class="heat-formula">p<sub>Ω</sub> = η j²&nbsp; (W/m³)</div></div>
+         </section>
+         <section class="heat-card" aria-labelledby="rfTitle"><div class="heat-card-head"><div><span class="heat-kicker">02 · RISCALDAMENTO CON ONDE</span><h2 id="rfTitle">Dalle antenne alle particelle</h2><p>Onde elettromagnetiche adatte possono penetrare nel plasma e cedere energia per <b>assorbimento risonante</b>. Scegli quale sistema vedere: microonde ECRH sugli elettroni o radiofrequenza ICRH sugli ioni.</p></div><button type="button" class="heat-button" id="rfSwitch" aria-pressed="false">▶ Accendi le onde</button></div>
+           <div class="heat-modes" role="group" aria-label="Tipo di riscaldamento con onde" style="margin:0 0 12px"><button type="button" class="heat-mode" data-rf="e" aria-pressed="true">ECRH · elettroni</button><button type="button" class="heat-mode" data-rf="i" aria-pressed="false">ICRH · ioni</button></div>
+           <canvas id="rfHeatCanvas" class="heat-canvas" width="960" height="360" role="img" aria-label="A sinistra una guida d'onda o antenna sul bordo; le onde entrano nel plasma e la specie selezionata aumenta la sua agitazione."></canvas>
+           <div class="heat-footnote"><p id="rfInfo"><b>ECRH:</b> microonde immesse tramite guida d'onda e lanciatore; gli elettroni assorbono energia, che può poi essere scambiata con gli ioni.</p><div class="heat-formula" id="rfFormula">ECRH → elettroni</div></div>
+           <p class="lab-caveat">Schema qualitativo: posizione di assorbimento, propagazione e velocità delle particelle non sono calcolate. ICRH ed ECRH usano lanciatori differenti; non tutte le onde sono assorbite automaticamente.</p>
+         </section>
+         <div class="beam-divider"><span class="heat-kicker">03 · NEUTRAL BEAM INJECTION (NBI)</span><h2>Un fascio di atomi veloci porta energia nel plasma</h2><p>Confronta il fascio carico e quello neutro. Poi, nell'ingrandimento sotto, segui un <b>atomo neutro veloce</b>: entra nel plasma, si ionizza e trasferisce energia agli ioni e agli elettroni.</p><div class="heat-transfer-steps"><span>D⁻ accelerato</span><b>→</b><span>D⁰ neutro</span><b>→</b><span>D⁺ ionizzato nel plasma</span><b>→</b><span>energia a e⁻ e ioni</span></div></div>
+       `);
+
+      detail.querySelector('.under-panels').insertAdjacentHTML('beforebegin',`
+        <section class="panel nbi-zoom" aria-labelledby="nbiZoomHeading">
+          <div class="nbi-zoom-head"><div><div class="heat-kicker">INGRANDIMENTO: DENTRO IL PLASMA</div>
+            <h3 id="nbiZoomHeading">Segui un atomo neutro veloce: dove va la sua energia?</h3>
+            <p>Un D&#8304; penetra nel plasma senza essere deviato direttamente dal campo. Dopo l'ionizzazione, lo ione veloce D&#8314; cede energia agli elettroni e agli ioni circostanti in numerose interazioni coulombiane.</p>
+          </div><button class="nbi-replay" id="nbiReplay" type="button">&#9654; Segui un neutro veloce</button></div>
+          <div class="nbi-timeline" aria-label="Fasi del trasferimento di energia">
+            <span data-nbi-step="0" class="active">1 &middot; D&#8304; entra nel plasma</span><span data-nbi-step="1">2 &middot; Ionizzazione: D&#8314;</span><span data-nbi-step="2">3 &middot; Energia a e&#8315; e ioni</span>
+          </div>
+          <canvas id="nbiBilliardsCanvas" class="nbi-microscope" width="960" height="340" role="img" aria-label="Ingrandimento animato: un atomo di deuterio neutro attraversa il bordo, viene ionizzato e il deuterone veloce trasferisce energia a elettroni e ioni con numerose interazioni coulombiane. Le particelle del plasma iniziano a muoversi piu' velocemente."></canvas>
+          <div class="nbi-zoom-tail"><strong id="nbiZoomStatus" aria-live="polite">D&#8304; in ingresso: neutro e veloce</strong><p class="nbi-zoom-caption">Come in un biliardo, si vede energia passare da una particella alle altre. Ma nel plasma le particelle cariche interagiscono soprattutto tramite forze elettriche a distanza: non sono urti tra sfere rigide. Schema qualitativo e rallentato.</p></div>
+        </section>
+`);
+      const model={mode:'neutral',energy:1,demo:0,auto:false,lastSwitch:0,ohmOn:false,rfOn:false,rfMode:'e',ohmChange:0,rfChange:0,billiardBase:0,billiardPhase:-1};const run=startExtra('beamCanvas',model,drawBeam);bindExtraCommon();
+       const ohmButton=document.getElementById('ohmSwitch'),rfButton=document.getElementById('rfSwitch');
+       function syncHeat(){ohmButton.setAttribute('aria-pressed',String(model.ohmOn));ohmButton.textContent=model.ohmOn?'■ Spegni Iₚ':'▶ Accendi Iₚ';rfButton.setAttribute('aria-pressed',String(model.rfOn));rfButton.textContent=model.rfOn?'■ Spegni le onde':'▶ Accendi le onde';document.querySelectorAll('[data-rf]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.rf===model.rfMode)));document.getElementById('rfInfo').innerHTML=model.rfMode==='e'?'<b>ECRH:</b> microonde immesse tramite guida d’onda e lanciatore; gli elettroni assorbono energia, che può poi essere scambiata con gli ioni.':'<b>ICRH:</b> onde radio trasmesse da un’antenna al bordo; attraverso la risonanza l’energia si deposita sugli ioni (anche indirettamente in alcune configurazioni).';document.getElementById('rfFormula').textContent=model.rfMode==='e'?'ECRH → elettroni':'ICRH → ioni';}
+       ohmButton.addEventListener('click',()=>{model.ohmOn=!model.ohmOn;model.ohmChange=run.t;syncHeat()});
+       rfButton.addEventListener('click',()=>{model.rfOn=!model.rfOn;model.rfChange=run.t;syncHeat()});
+       document.querySelectorAll('[data-rf]').forEach(b=>b.addEventListener('click',()=>{model.rfMode=b.dataset.rf;model.rfChange=run.t;syncHeat()}));syncHeat();
+      document.getElementById('nbiReplay').addEventListener('click',()=>{model.mode='neutral';model.auto=false;model.billiardBase=run.t;model.billiardPhase=-1;sync();});
+      function sync(){document.querySelectorAll('[data-beam]').forEach(q=>q.setAttribute('aria-pressed',String(q.dataset.beam===model.mode)));let s=model.energy.toFixed(1).replace('.',',')+' MeV';document.getElementById('beamEnergyVal').textContent=s;document.getElementById('beamEStat').textContent=s;document.getElementById('beamResult').textContent=model.mode==='neutral'?'Neutri':'Carico';document.getElementById('extCaption').textContent=model.mode==='neutral'?'D⁰ ENTRA → D⁺ SI FORMA → ENERGIA AL PLASMA':'IONI: TRAIETTORIA DEVIATA DAL CAMPO'}
       document.querySelectorAll('[data-beam]').forEach(b=>b.addEventListener('click',()=>{model.mode=b.dataset.beam;model.auto=false;sync()}));
       document.getElementById('beamEnergy').addEventListener('input',e=>{model.energy=+e.target.value;sync()});
       document.getElementById('beamDemo').addEventListener('click',()=>{model.mode='ion';model.auto=true;model.lastSwitch=run.t;sync();toast('Prima: particelle cariche. Poi vedrai il fascio neutro.')});
       document.getElementById('beamReveal').addEventListener('click',()=>{document.getElementById('beamAnswer').textContent='La carica permette di accelerarle elettricamente. La neutralizzazione evita la deflessione magnetica durante l\'iniezione.'});
-      document.getElementById('extraReset').addEventListener('click',()=>{model.mode='neutral';model.energy=1;model.auto=false;document.getElementById('beamEnergy').value=1;sync()});
+      document.getElementById('extraReset').addEventListener('click',()=>{model.mode='neutral';model.energy=1;model.auto=false;model.ohmOn=false;model.rfOn=false;model.rfMode='e';model.billiardBase=run.t;model.billiardPhase=-1;document.getElementById('beamEnergy').value=1;syncHeat();sync()});
       model.sync=sync;sync();
     }
+
+    function heatCanvasStart(canvas){
+      const c=canvas.getContext('2d');c.clearRect(0,0,960,360);
+      let gradient=c.createLinearGradient(0,0,960,360);gradient.addColorStop(0,'#10283d');gradient.addColorStop(1,'#071524');c.fillStyle=gradient;c.fillRect(0,0,960,360);
+      c.strokeStyle='rgba(137,203,225,.052)';c.lineWidth=1;
+      for(let x=0;x<960;x+=48){c.beginPath();c.moveTo(x,0);c.lineTo(x,360);c.stroke()}
+      for(let y=0;y<360;y+=48){c.beginPath();c.moveTo(0,y);c.lineTo(960,y);c.stroke()}
+      return c;
+    }
+    function heatText(c,txt,x,y,size=15,color='#d9edf9',align='left',bold=true){c.font=(bold?'700 ':'500 ')+size+'px system-ui,Arial';c.textAlign=align;c.fillStyle=color;c.fillText(txt,x,y);c.textAlign='left'}
+    function heatGlow(c,x,y,r,color){c.save();c.shadowBlur=r*2.5;c.shadowColor=color;c.fillStyle=color;c.beginPath();c.arc(x,y,r,0,Math.PI*2);c.fill();c.restore()}
+    function heatDrawOhmic(canvas,m,t){
+      const c=heatCanvasStart(canvas),on=m.ohmOn,pulse=on?(0.7+0.3*Math.sin(t*1.5)):0;
+      heatText(c,'TOKAMAK VISTO DALL’ALTO · SCHEMA',27,37,15,'#a7cddd');
+      // A transformer-like primary drives the electric field in the plasma loop.
+      c.save();c.strokeStyle='rgba(111,216,230,.35)';c.lineWidth=2;c.setLineDash([6,8]);c.beginPath();c.moveTo(233,179);c.lineTo(326,179);c.stroke();c.setLineDash([]);c.restore();
+      boxArt(c,31,104,196,153,'rgba(16,45,68,.85)','rgba(118,197,225,.35)');
+      heatText(c,'SOLENOIDE',129,140,15,'#b7ddeb','center');
+      for(let k=0;k<6;k++){const x=66+k*25;c.strokeStyle=on?'#ffca82':'#6789a5';c.lineWidth=5;c.beginPath();c.ellipse(x,180,8,23,0,0,Math.PI*2);c.stroke()}
+      heatText(c,'flusso variabile',128,230,13,'#9bbbd1','center',false);
+      // Toroidal plasma ring in projection; light warms when energized.
+      c.save();c.shadowColor=on?'#fba85e':'#57b9d3';c.shadowBlur=on?26+8*pulse:11;
+      c.beginPath();c.ellipse(602,178,274,127,0,0,Math.PI*2);c.ellipse(602,178,111,49,0,0,Math.PI*2);
+      c.fillStyle=on?'rgba(247,131,77,.27)':'rgba(93,147,207,.21)';c.fill('evenodd');c.restore();
+      for(const [rx,ry,col] of [[274,127,'rgba(170,211,236,.8)'],[111,49,'rgba(127,194,235,.55)']]){c.beginPath();c.ellipse(602,178,rx,ry,0,0,Math.PI*2);c.lineWidth=2.4;c.strokeStyle=col;c.stroke()}
+      c.fillStyle='rgba(8,26,42,.9)';c.beginPath();c.ellipse(602,178,104,45,0,0,Math.PI*2);c.fill();
+      heatText(c,'Iₚ',602,184,23,on?'#ffda8d':'#8caabf','center');
+      // Around the full closed loop, a directed flow and agitation are independently indicated.
+      const speed=on?.38:.045;
+      for(let k=0;k<29;k++){
+        let a=k/29*Math.PI*2+t*speed+(k%3)*.007;
+        let r=1+(Math.sin(k*17.3+t*(on?5.5:1.6))* (on?.105:.045));
+        let x=602+Math.cos(a)*184*r,y=178+Math.sin(a)*84*r;
+        heatGlow(c,x,y,k%4===0?5.2:3.4,k%4===0?'#ffcf94':'#8de9f2');
+        if(on&&k%5===0){let dx=-Math.sin(a)*13,dy=Math.cos(a)*6;arrowArt(c,x,y,x+dx,y+dy,'rgba(255,207,138,.82)',1.6)}
+      }
+      if(on){for(let k=0;k<7;k++){let a=(k/7)*Math.PI*2+t*.34;c.strokeStyle='rgba(255,172,104,.3)';c.lineWidth=3;c.beginPath();c.ellipse(602,178,208,96,0,a,a+.55);c.stroke()}}
+      heatText(c,on?'CORRENTE INDOTTA ATTIVA':'CORRENTE NON ATTIVATA',602,332,17,on?'#ffd393':'#96b6c9','center');
+      heatText(c,'Iₚ → dissipazione resistiva → energia termica',28,319,14,on?'#ffdaaf':'#a2bcd0', 'left',false);
+      heatText(c,'Agitazione termica già presente',29,344,11,'#7f9fb5','left',false);
+    }
+    function heatDrawRF(canvas,m,t){
+      const c=heatCanvasStart(canvas),on=m.rfOn,e=m.rfMode==='e';
+      const target=e?'ELETTRONI':'IONI';
+      heatText(c,e?'ECRH · MICROONDE':'ICRH · RADIOFREQUENZE',28,39,15,'#a7d7e6');
+      // Plasma poloidal cross-section and launcher on the left edge.
+      c.save();let gg=c.createRadialGradient(636,178,22,626,184,320);
+      gg.addColorStop(0,'rgba(120,103,214,.33)');gg.addColorStop(1,'rgba(87,130,212,.03)');
+      c.fillStyle=gg;c.beginPath();c.ellipse(645,176,257,126,0,0,Math.PI*2);c.fill();c.strokeStyle='rgba(173,145,255,.87)';c.lineWidth=3.3;c.stroke();c.restore();
+      c.beginPath();c.ellipse(645,176,174,89,0,0,Math.PI*2);c.strokeStyle='rgba(153,203,245,.18)';c.lineWidth=2;c.setLineDash([7,10]);c.stroke();c.setLineDash([]);
+      // Microwaves through waveguide vs ICRH strap antenna.
+      if(e){
+        boxArt(c,32,138,174,79,'rgba(20,53,75,.86)','rgba(109,208,230,.42)',9);heatText(c,'GUIDA D’ONDA',119,169,15,'#b1edf3','center');
+        heatText(c,'microonde',119,193,13,'#8caec7','center',false);
+        c.fillStyle='#244a67';c.fillRect(207,160,183,38);c.strokeStyle='#7ae9ef';c.lineWidth=2;c.strokeRect(207,160,183,38);
+        for(let i=0;i<3;i++)arrowArt(c,263+i*33,178,284+i*33,178,'rgba(128,245,246,.67)',2);
+        heatText(c,'lanciatore',354,147,12,'#a4c6dc','center',false);
+      }else{
+        boxArt(c,32,143,165,73,'rgba(20,53,75,.86)','rgba(255,190,139,.43)',9);heatText(c,'GENERATORE RF',115,174,14,'#ffd6b0','center');
+        heatText(c,'MHz',115,195,13,'#b4cbd9','center',false);
+        lineArt(c,[[197,166],[280,166],[334,143]],'#e6ac81',7);lineArt(c,[[197,192],[280,192],[334,207]],'#e6ac81',7);
+        for(let j=0;j<4;j++){let y=139+j*24;lineArt(c,[[345,y],[360,y],[365,y+6]],'#ffce96',7)}
+        heatText(c,'antenna al bordo',334,113,12,'#ffd0a5','center',false);
+      }
+      // Travelling waves are deliberately stylized, and a localized interaction region is shown.
+      if(on){
+        c.save();c.beginPath();c.ellipse(645,176,248,120,0,0,Math.PI*2);c.clip();
+        let tint=e?'#75f3f7':'#ffcd8b';
+        for(let wave=0;wave<4;wave++){
+          c.beginPath();let shift=(t*125+wave*99)%470;
+          for(let x=388;x<865;x+=4){let env=Math.exp(-Math.pow((x-410-shift)/105,2));let y=176+(wave-1.5)*12+Math.sin((x-410)/20-t*9+wave)*17*env;if(x===388)c.moveTo(x,y);else c.lineTo(x,y)}
+          c.strokeStyle=e?'rgba(122,244,247,.6)':'rgba(255,195,122,.62)';c.lineWidth=2.6;c.shadowColor=tint;c.shadowBlur=10;c.stroke();
+        }
+        const focusX=e?625:692;
+        c.strokeStyle=e?'rgba(110,250,245,.48)':'rgba(255,192,114,.52)';c.lineWidth=2.2;c.setLineDash([7,7]);c.beginPath();c.ellipse(focusX,176,55,83,0,0,Math.PI*2);c.stroke();c.restore();
+      }
+      // Same background thermal motion while powered off; chosen population gets extra motion when on.
+      for(let k=0;k<35;k++){
+        const isIon=k%3===0, highlighted=(e?!isIon:isIon),a=k*2.3999;
+        const sx=620+Math.cos(a)* (60+(k*67)%151),sy=176+Math.sin(a)*(31+(k*43)%82);
+        const velocity=(on&&highlighted)?2.4:.48;
+        let x=sx+Math.sin(t*velocity+k*1.6)*((on&&highlighted)?13:4);
+        let y=sy+Math.cos(t*velocity*.87+k*.73)*((on&&highlighted)?14:4);
+        if(((x-645)/251)**2+((y-176)/121)**2>.97)continue;
+        const r=isIon?5.7:3.2;
+        heatGlow(c,x,y,r,isIon?(on&&highlighted?'#ffbd8e':'#bd789a'):(on&&highlighted?'#99fff8':'#7da5c2'));
+        if(on&&highlighted&&k%3===0){c.strokeStyle=isIon?'rgba(255,190,146,.6)':'rgba(160,255,252,.58)';c.lineWidth=1.8;c.beginPath();c.moveTo(x-9,y-7);c.lineTo(x+8,y+9);c.stroke()}
+      }
+      heatText(c,'PLASMA',652,336,15,'#cbdcf0','center');
+      heatText(c,on?target+' · ENERGIA ASSORBITA':'ONDE SPENTE · MOTO TERMICO INIZIALE',506,29,14,on?(e?'#92ffff':'#ffd09c'):'#9cbacc','left');
+      heatText(c,'blu: e⁻    arancio: ioni',31,330,13,'#9ebdd0','left',false);
+    }
+    function drawHeatPreviews(run){
+      if(!run.ohmicCanvas){run.ohmicCanvas=document.getElementById('ohmicHeatCanvas');run.rfCanvas=document.getElementById('rfHeatCanvas')}
+      if(run.ohmicCanvas&&run.rfCanvas){heatDrawOhmic(run.ohmicCanvas,run.model,run.t);heatDrawRF(run.rfCanvas,run.model,run.t)}
+      drawNbiBilliards(run);
+    }
+
+
+    // V29: moving D0 + ionization + successive energy exchanges with charged particles.
+    // The recoil is deliberately exaggerated for visibility, not hard-sphere physics.
+    function drawNbiBilliards(run){
+      const cv=document.getElementById('nbiBilliardsCanvas');if(!cv)return;
+      const c=cv.getContext('2d');const m=run.model;
+      const w=960,h=340,t=run.t;
+      c.clearRect(0,0,w,h);
+      let bg=c.createLinearGradient(0,0,960,340);
+      bg.addColorStop(0,'#0b2137');bg.addColorStop(1,'#0a1427');c.fillStyle=bg;c.fillRect(0,0,w,h);
+      c.strokeStyle='rgba(121,179,214,.07)';c.lineWidth=1;
+      for(let x=0;x<w;x+=48){c.beginPath();c.moveTo(x,0);c.lineTo(x,h);c.stroke()}
+      for(let y=0;y<h;y+=48){c.beginPath();c.moveTo(0,y);c.lineTo(w,y);c.stroke()}
+      c.save();let gr=c.createRadialGradient(660,169,25,660,169,360);
+      gr.addColorStop(0,'rgba(95,104,214,.32)');gr.addColorStop(1,'rgba(36,55,121,.01)');
+      c.fillStyle=gr;c.beginPath();c.ellipse(667,171,289,147,0,0,2*Math.PI);c.fill();
+      c.strokeStyle='rgba(159,153,237,.65)';c.lineWidth=2.2;c.stroke();c.restore();
+      labelArt(c,'REGIONE DI PLASMA',670,27,'#c7c7ff',14,'center');
+      labelArt(c,'FASCIO D\u2070',97,51,'#bdf9f7',15);
+      lineArt(c,[[30,168],[355,168]],'rgba(115,242,242,.21)',13);
+      arrowArt(c,123,169,318,169,'rgba(125,236,237,.33)',2.3,[7,9]);
+      const cycle=8.2, tau=((t-m.billiardBase)%cycle+cycle)%cycle;
+      const events=[{time:3.12,x:482,y:151,tx:482,ty:115,ion:false,dx:9,dy:-43},
+                    {time:4.26,x:581,y:184,tx:578,ty:228,ion:true,dx:-2,dy:54},
+                    {time:5.46,x:687,y:163,tx:687,ty:122,ion:false,dx:28,dy:-37},
+                    {time:6.63,x:784,y:178,tx:783,ty:221,ion:true,dx:20,dy:48}];
+      const numDone=events.filter(e=>tau>=e.time).length;
+      const stage=(tau<2.11?0:tau<2.65?1:2);
+      if(m.billiardPhase!==stage){
+        m.billiardPhase=stage;
+        document.querySelectorAll('[data-nbi-step]').forEach((el)=>el.classList.toggle('active',Number(el.dataset.nbiStep)===stage));
+        const text=stage===0?'Atomo D\u2070: penetra nel plasma senza deviazione magnetica':
+              stage===1?'L\u2019atomo perde un elettrone: nasce uno ione D\u207a veloce':
+              'D\u207a rallenta: energia trasferita a elettroni e ioni';
+        const status=document.getElementById('nbiZoomStatus');if(status)status.textContent=text;
+      }
+      // Large particles in the background. Their random-looking paths are deterministic.
+      const seed=[];
+      for(let j=0;j<20;j++){
+        let a=j*2.39996323,r=56+(j*47%177),x=673+Math.cos(a)*r,y=170+Math.sin(a)*r*.69;
+        if(x<407||x>906||y<46||y>297)continue;
+        seed.push({x,y,j,ion:j%4===0});
+      }
+      const plasmaHeat=numDone/4;
+      seed.forEach(p=>{
+        const speed=.45+plasmaHeat*2.2;
+        const amp=2.2+plasmaHeat*8.6;
+        let x=p.x+Math.sin(t*speed+p.j*1.8)*amp;
+        let y=p.y+Math.cos(t*speed*.92+p.j*2.4)*amp;
+        bubble(c,x,y,p.ion?6.7:4.4,p.ion?'#f7a878':'#8fc9fa',p.ion?9:7);
+        if(plasmaHeat>.1&&p.j%5===0){
+          c.strokeStyle=p.ion?'rgba(246,176,112,.49)':'rgba(148,217,248,.42)';c.lineWidth=1.7;
+          c.beginPath();c.moveTo(x-7,y+6);c.lineTo(x+7,y-6);c.stroke();
+        }
+      });
+      // Four explicitly visible interactions and subsequent recoil trajectories.
+      events.forEach((e,i)=>{
+        const d=tau-e.time;
+        const age=Math.max(0,Math.min(1,d/.8));
+        let xx=e.tx+(d>0?e.dx*age:0),yy=e.ty+(d>0?e.dy*age:0);
+        if(d>0){
+          c.save();c.strokeStyle=e.ion?'rgba(255,195,131,.73)':'rgba(149,225,250,.72)';
+          c.lineWidth=2.2;
+          c.beginPath();c.moveTo(e.tx,e.ty);c.lineTo(xx,yy);c.stroke();c.restore();
+        }
+        bubble(c,xx,yy,e.ion?11:8,e.ion?'#ffb17a':'#87dfff',d>=0&&d<1?22:14);
+        if(d>=0&&d<.72){
+          let fade=1-d/.72;
+          c.save();c.strokeStyle='rgba(255,220,141,'+(.78*fade)+')';c.lineWidth=2.4;
+          c.beginPath();c.arc(e.x,e.y,9+(1-fade)*43,0,2*Math.PI);c.stroke();
+          arrowArt(c,e.x,e.y,xx,yy,'rgba(253,222,140,'+(.7*fade+.2)+')',3);
+          c.restore();
+          labelArt(c,'ENERGIA',e.x,e.y-49,'#ffecaa',12,'center');
+        }
+      });
+      // One marked fast deuterium: neutral on entry, fast ion after ionization.
+      if(tau<2.16){
+        const u=Math.min(1,tau/2.16);
+        const x=75+305*(u*u*(3-2*u)),y=169;
+        lineArt(c,[[Math.max(58,x-105),y],[x,y]],'rgba(157,247,240,.62)',4);
+        bubble(c,x,y,12,'#b4fff5',22);
+        labelArt(c,'D\u2070 NEUTRO VELOCE',Math.min(400,x+12),y-23,'#d9fff9',13);
+      }else{
+        const dt=tau-2.16;
+        if(dt<.6){
+          const fade=1-dt/.6;
+          c.save();c.strokeStyle='rgba(158,255,248,'+(.73*fade)+')';c.lineWidth=3.0;
+          c.beginPath();c.arc(380,169,18+(1-fade)*64,0,2*Math.PI);c.stroke();c.restore();
+          const eX=387+Math.sin(dt*6)*33, eY=169-62*dt/.6;
+          bubble(c,eX,eY,4.5,'#8bd9ff',17);
+          labelArt(c,'IONIZZAZIONE',387,103,'#bafff7',13,'center');
+        }
+        const points=[{time:2.16,x:380,y:169},{time:3.12,x:482,y:151},{time:4.26,x:581,y:184},
+                      {time:5.46,x:687,y:163},{time:6.63,x:784,y:178},{time:8.0,x:873,y:159}];
+        let x=points[points.length-1].x,y=points[points.length-1].y;
+        for(let i=1;i<points.length;i++){
+          if(tau<=points[i].time){
+            const a=points[i-1],b=points[i],f=Math.max(0,Math.min(1,(tau-a.time)/(b.time-a.time)));
+            x=a.x+(b.x-a.x)*f;y=a.y+(b.y-a.y)*f;break;
+          }
+        }
+        // Progressive fading of the energetic particle trail makes its energy loss legible.
+        const k=numDone;
+        c.save();c.shadowColor='#ffe3a2';c.shadowBlur=Math.max(3,19-3*k);
+        lineArt(c,[[x-36,y+3],[x-8,y]],'rgba(255,210,143,'+(0.75-0.13*k)+')',Math.max(1.7,5-0.55*k));
+        c.restore();bubble(c,x,y,12,'#ffdf95',Math.max(9,24-3*k));
+        labelArt(c,'D\u207a VELOCE',Math.min(850,x+18),Math.max(74,y-31),'#ffe6b5',12);
+      }
+      // Explicit scale-independent summary: energy goes from fast D+ to plasma.
+      boxArt(c,23,255,310,64,'rgba(9,29,44,.94)','rgba(103,201,221,.31)',10);
+      labelArt(c,'ENERGIA TRASFERITA AL PLASMA',38,278,'#beddec',13);
+      for(let i=0;i<4;i++){c.fillStyle=i<numDone?'#ffca88':'rgba(111,157,181,.24)';c.fillRect(38+i*66,291,54,10)}
+      labelArt(c,numDone===4?'e\u207b e ioni in moto pi\u00f9 rapido':'Interazioni successive',38,316,numDone===4?'#ffe9b5':'#9bc7d7',12);
+      labelArt(c,'e\u207b',871,316,'#8bdfff',14);labelArt(c,'ioni',914,316,'#ffbb8b',14);
+      if(m.mode==='ion'){
+        c.save();c.fillStyle='rgba(6,23,39,.84)';c.fillRect(0,0,960,340);c.restore();
+        arrowArt(c,150,155,450,225,'#ffc091',4);
+        labelArt(c,'FASCIO CARICO',480,148,'#ffd9ba',24,'center');
+        labelArt(c,'Deviato dal campo prima di attraversare il plasma.',480,185,'#c6dcec',17,'center');
+        labelArt(c,'Scegli D\u2070 neutro oppure premi il pulsante sopra.',480,228,'#88cbd9',15,'center');
+      }
+    }
+
     function drawBeam(run){
+      drawHeatPreviews(run);
       let c=useArt(run),m=run.model,t=run.t;
       if(m.auto&&t-m.lastSwitch>3.1){m.mode='neutral';m.auto=false;m.sync();toast('Dopo il neutralizzatore, i neutri attraversano B senza deviazione.')}
       labelArt(c,'COME ARRIVA ENERGIA AL PLASMA?',43,57,'#b8d6e5',17);
@@ -1270,21 +1572,46 @@ const plasmaExamplePhotos={"aurora":"data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAA
       labelArt(c,'PLASMA',786,132,'#eee4ff',18,'center');
       labelArt(c,'B',840,437,'#89dce9',18,'center');
       for(let x=700;x<892;x+=43){lineArt(c,[[x,418],[x,385]],'rgba(85,228,235,.25)',2,[5,6])}
-      let path=[];for(let x=105;x<=905;x+=7){let y=286;if(m.mode==='ion'&&x>=641){let d=x-641;y+=.0032*d*d}path.push([x,y])}
+      let path=[];for(let x=105;x<=(m.mode==='neutral'?744:905);x+=7){let y=286;if(m.mode==='ion'&&x>=641){let d=x-641;y+=.0032*d*d}path.push([x,y])}
       lineArt(c,path,m.mode==='neutral'?'rgba(104,238,238,.55)':'rgba(255,176,139,.65)',3,[8,7]);
       let beamV=.37+m.energy*.57;
       for(let i=0;i<9;i++){
-        let x=105+((t*170*beamV+i*103)%735),y=286;
+        let x=105+((t*170*beamV+i*103)%(m.mode==='neutral'?640:735)),y=286;
         if(m.mode==='ion'&&x>641){let d=x-641;y+=.0032*d*d}
         bubble(c,x,y,5.4,x<613||m.mode==='ion'?'#ffb18e':'#8cfff3',14);
       }
-      if(m.mode==='neutral'){
-        for(let j=0;j<14;j++){let xx=722+((j*37+t*44)%138),yy=218+(j*53%130);
-          let size=3+2*Math.sin(t*2+j);
-          bubble(c,xx,yy,size,j%2?'#ffb18e':'#bfa3ff',10);
-        }
-        labelArt(c,'IONIZZAZIONE + COLLISIONI',779,465,'#c2d8e9',14,'center');
-      }else labelArt(c,'DEVIAZIONE MAGNETICA (SCHEMATICA)',756,466,'#ffd0b5',14,'center');
+       if(m.mode==='neutral'){
+         // The neutral is ionized; the fast ion changes orbit and thermalizes gradually.
+         const ionx=731,iony=286;
+         const blink=.5+.5*Math.sin(t*7);
+         c.save();c.strokeStyle='rgba(162,253,245,'+(.2+blink*.55)+')';c.lineWidth=2.4;
+         c.beginPath();c.arc(ionx,iony,14+blink*7,0,2*Math.PI);c.stroke();c.restore();
+         labelArt(c,'D⁰ → D⁺ + e⁻',732,200,'#b7fff5',14,'center');
+         // One curved energetic-ion orbit following the magnetic geometry (schematic).
+         const fastCurve=[];for(let k=0;k<=66;k++){
+           const u=k/66,theta=2.2+u*3.4;
+           fastCurve.push([792+48*Math.cos(theta),285+91*Math.sin(theta)])
+         }
+         lineArt(c,fastCurve,'rgba(255,195,116,.49)',2,[5,6]);
+         const f=(t*.19*m.energy)%1,idx=Math.min(65,Math.floor(f*66));
+         const ionpos=fastCurve[idx];bubble(c,ionpos[0],ionpos[1],7.1,'#ffdc8e',20);
+         labelArt(c,'D⁺ VELOCE',805,388,'#ffe5ae',13,'center');
+         // Many weak Coulomb interactions, not hard-sphere impacts.
+         for(let j=0;j<14;j++){
+           let angle=j*2.39996,rad=27+(j*19%58);
+           let xx=787+Math.cos(angle)*rad,yy=282+Math.sin(angle)*rad*.9;
+           const phase=t*(1.5+m.energy*.35)+j*1.7;
+           let jitter=.7+2.7*Math.sin(phase);
+           let color=j%3===0?'#ffb18e':'#abdcff';
+           bubble(c,xx+Math.cos(phase)*jitter,yy+Math.sin(phase)*jitter,3.2+(j%3),color,11);
+           if(j%3===0){
+             let light=(Math.sin(t*5.2+j*1.4)+1)/2;
+             c.strokeStyle='rgba(255,221,145,'+(.12+.53*light)+')';c.lineWidth=1.8;
+             c.beginPath();c.moveTo(xx-5,yy-6);c.lineTo(xx+5+6*light,yy+5+5*light);c.stroke();
+           }
+         }
+         labelArt(c,'INTERAZIONI COULOMBIANE',785,465,'#c2d8e9',13,'center');
+       }else labelArt(c,'DEVIAZIONE MAGNETICA (SCHEMATICA)',756,466,'#ffd0b5',14,'center');
       c.restore();
     }
     function renderPlant(m){
