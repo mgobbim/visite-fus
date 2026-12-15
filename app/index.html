@@ -49,6 +49,18 @@
     @media(max-width:900px){.energy-sources{grid-template-columns:repeat(2,minmax(0,1fr))}.energy-intro{grid-template-columns:1fr}.energy-detail{grid-template-columns:1fr}.energy-ref{grid-template-columns:1fr;gap:12px}.energy-illustration{min-height:170px}.energy-illustration svg{max-height:210px}.energy-detail-copy{padding:10px 22px 23px}.energy-banner{grid-template-columns:1fr 220px}}
     @media(max-width:600px){.energy-banner{grid-template-columns:1fr}.energy-banner-text{padding:22px}.energy-banner-graphic{height:145px;min-height:145px;overflow:hidden}.sector-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.energy-sources{grid-template-columns:1fr 1fr;gap:8px}.energy-source{gap:4px;padding:8px 6px}.energy-source svg{width:47px;height:46px}.energy-source .src-label{font-size:12px}.energy-source .src-percent{font-size:10px}.energy-advlist{grid-template-columns:1fr}.energy-section{padding:16px}.energy-ref{padding:16px}.energy-mode-tabs{width:100%}.energy-mode-tabs button{flex:1;padding:8px 7px}}
 
+    /* V32 · Due tempi didattici: prima il mix, poi la sfida quantitativa. */
+    #energyChallenge[hidden],#energyQuizPanel[hidden]{display:none!important}
+    .energy-stage-switch{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;border:1px solid rgba(115,223,227,.38);border-radius:16px;background:linear-gradient(112deg,rgba(30,75,94,.6),rgba(15,35,57,.8));padding:20px 22px;margin-top:18px}
+    .energy-stage-switch h3{margin:5px 0 6px;font-size:clamp(18px,2.1vw,25px)}
+    .energy-stage-switch p{font-size:13px;color:#b5d3e2;line-height:1.5;margin:0;max-width:620px}
+    .energy-stage-switch .primary{white-space:normal}
+    .energy-challenge-body{margin-top:18px;scroll-margin-top:70px}
+    .nu-energy-panel{padding:21px 24px}
+    .nu-energy-panel h3{margin:5px 0;font-size:clamp(19px,2.3vw,26px)}
+    .nu-energy-hint{font-size:13px;color:#b4cad8;line-height:1.5}
+    .nu-energy-panel .nu-balance span:first-child{background:#ffbb98}
+    @media(max-width:600px){.energy-stage-switch{padding:15px}.energy-stage-switch button{width:100%}.nu-energy-panel{padding:17px}}
     /* 07 · From the global energy challenge to nuclear energy. */
     .nuclear-banner{grid-column:1/-1;display:grid;grid-template-columns:1fr 300px;align-items:center;text-align:left;overflow:hidden;border:1px solid rgba(179,156,255,.32);border-radius:21px;padding:0;min-height:188px;background:radial-gradient(ellipse at 87% 45%,rgba(151,113,245,.14),transparent 42%),linear-gradient(112deg,#15283f,#111d34 60%,#22203d);color:var(--ink);box-shadow:var(--shadow);transition:.2s}
     .nuclear-banner:hover{transform:translateY(-3px);border-color:#bfa5ff}.nuclear-banner-copy{padding:25px 28px 25px 31px}.nuclear-banner .intro-tag{font-size:11px;font-weight:850;letter-spacing:.14em;color:#cebbff}.nuclear-banner h3{margin:8px 0 8px;font-size:clamp(23px,2.4vw,34px);line-height:1.16;letter-spacing:-.03em}.nuclear-banner p{color:#afc3d6;max-width:620px;font-size:14px;line-height:1.55;margin-bottom:10px}.nuclear-banner .open-nuclear{font-size:13px;font-weight:800;color:#d9c8ff}.nuclear-banner-art{display:grid;place-items:center;min-height:188px}.nuclear-banner-art svg{width:95%;height:160px}
@@ -330,7 +342,31 @@
 body.italy-detail-open{overflow:hidden}
 @media(max-width:720px){.italy-detail-overlay{padding:7px;align-items:center}.italy-detail-dialog{max-height:96dvh;border-radius:15px}.italy-detail-top{padding:17px 16px 13px}.italy-detail-top h2{font-size:27px}.italy-detail-close{padding:9px 11px;font-size:12px}.italy-detail-hero{grid-template-columns:1fr;padding:0 16px 14px;gap:14px}.italy-detail-photo img{height:225px}.italy-detail-lead{font-size:16px}.italy-detail-sections{grid-template-columns:1fr;padding:0 16px 14px}.italy-detail-section{padding:15px}.italy-detail-foot{padding:15px 16px}}
 
-</style>
+
+    /* V33 · Etichette integrate nel grafico del mix energetico. */
+    .energy-mix-graphic{container-type:inline-size;margin:12px 0 8px;min-width:0}
+    .energy-mix-desktop{position:relative;padding-top:68px}
+    .energy-mix-desktop .energy-sharebar{height:94px;margin:0;border-radius:12px}
+    .energy-mix-desktop .energy-sharebar button{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:4px;flex-shrink:0;min-width:0;color:#101c2a;line-height:1.08;position:relative;padding:4px 2px}
+    .energy-mix-desktop .energy-sharebar button b{font-size:clamp(18px,2.4cqw,31px);font-weight:850;font-variant-numeric:tabular-nums;letter-spacing:-.04em}
+    .energy-mix-desktop .energy-sharebar button span{font-size:clamp(11px,1.43cqw,18px);font-weight:800;text-align:center;max-width:100%;overflow-wrap:normal}
+    .energy-mix-desktop .energy-sharebar button:focus-visible{outline-offset:-4px;outline-color:#fff}
+    .energy-mix-callouts{position:absolute;inset:0 0 auto;height:68px}
+    .energy-mix-callouts svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+    .energy-mix-callout{position:absolute;top:0;transform:translateX(-50%);background:#10263c;border:1px solid var(--mix-color);border-radius:8px;color:#f5faff;display:flex;align-items:center;justify-content:center;gap:6px;min-height:35px;padding:5px 8px;line-height:1.13;font-size:clamp(12px,1.36cqw,17px);font-weight:750;white-space:nowrap;z-index:1}
+    .energy-mix-callout b{color:var(--mix-color);font-variant-numeric:tabular-nums;font-weight:850}
+    .energy-mix-mobile{display:none}
+    .energy-mix-mobile button{display:grid;grid-template-columns:minmax(0,1fr) 46px;gap:6px 12px;width:100%;text-align:left;background:rgba(7,22,37,.55);border:1px solid var(--line);border-radius:9px;padding:9px 11px;color:var(--ink);font-size:14px;align-items:center}
+    .energy-mix-mobile button strong{display:flex;align-items:center;gap:8px;line-height:1.15;font-size:14px}
+    .energy-mix-mobile button i{width:11px;height:11px;background:var(--mix-color);border-radius:3px;flex:none}
+    .energy-mix-mobile button b{color:var(--mix-color);text-align:right;font-size:17px;font-variant-numeric:tabular-nums}
+    .energy-mix-mobile .energy-mix-track{grid-column:1/-1;background:#21394e;border-radius:5px;height:7px;overflow:hidden}
+    .energy-mix-mobile .energy-mix-track span{display:block;width:var(--mix-width);height:100%;background:var(--mix-color);border-radius:5px}
+    .energy-mix-graphic button:hover{filter:brightness(1.13)}
+    @container (max-width:820px){.energy-mix-desktop{display:none}.energy-mix-mobile{display:grid;gap:6px}}
+    @media(max-width:900px){.energy-mix-desktop{display:none}.energy-mix-mobile{display:grid;gap:6px}}
+
+  </style>
 
 <link rel="manifest" href="./manifest.webmanifest">
 <link rel="apple-touch-icon" href="./icon-180.png">
@@ -579,7 +615,7 @@ body{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset
         const ex=document.getElementById('scientificExplain');if(ex)ex.textContent='Nello specchio magnetico il campo è più forte alle estremità. Per una particella carica in condizioni adiabatiche, μ = mv⊥²/(2B) resta circa costante. Avvicinandosi a una zona di B maggiore, v⊥ aumenta e |v∥| diminuisce fino a invertire il moto; il campo magnetico non compie lavoro. Non tutte le particelle sono intrappolate: quelle nel cono di perdita sfuggono. Questa è una simulazione qualitativa del moto della guida-centro.';
         return;
       }
-      const label=document.getElementById('orbitType');if(label){let type=state.charge===0?'MOTO RETTILINEO · PARTICELLA NEUTRA':state.B===0?'MOTO RETTILINEO · CAMPO SPENTO':state.angle===0?'MOTO PARALLELO AL CAMPO':state.angle===90?'MOTO CIRCOLARE':'TRAJETTORIA ELICOIDALE';label.textContent=type+(state.B>0?' · B VERSO '+(state.dir===1?'+z':'−z'):' · B = 0')}
+      const label=document.getElementById('orbitType');if(label){let type=state.charge===0?'MOTO RETTILINEO · PARTICELLA NEUTRA':state.B===0?'MOTO RETTILINEO · CAMPO SPENTO':state.angle===0?'MOTO PARALLELO AL CAMPO':state.angle===90?'MOTO CIRCOLARE':'TRAJETTORIA ELICOIDALE';label.textContent=type+(state.B>0?' · B VERSO '+(state.dir===1?'+z':'−z'):' · B = 0')+(state.B>0&&state.charge!==0&&state.angle>0?' · ROTAZIONE '+(state.charge*state.dir===1?'D⁺/+B':'INVERSA'):'')}
       let text='';if(state.charge===0)text='Una particella neutra non subisce la forza magnetica: in assenza di altre forze, mantiene la propria velocità e segue una retta.';
       else if(state.B===0)text='Senza campo magnetico e senza altre forze, la particella si muove in linea retta a velocità costante.';
       else if(state.angle===0)text='Con velocità parallela al campo, il prodotto vettoriale v × B è nullo: la particella procede in linea retta.';
@@ -610,12 +646,12 @@ body{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset
       let p=[];let num=260;
       if(charged){let phys=physics(),ref=0.018;let radius=state.angle===0?0:Math.min(1.32,Math.max(.15,.77*Math.pow(phys.r/ref,.48)));let zSpan=4.8*parallel/Math.cos(Math.PI/3);zSpan=Math.max(0,Math.min(6.6,zSpan));
         let tmax=6*Math.PI*frac;
-        for(let i=0;i<=num;i++){let t=tmax*i/num;let z=-zSpan/2+zSpan*t/(6*Math.PI);let x=radius*sign*Math.sin(t);let y=radius*sign*(Math.cos(t)-1);p.push([x,y,z]);}
+        for(let i=0;i<=num;i++){let t=tmax*i/num;let z=-zSpan/2+zSpan*t/(6*Math.PI);let x=radius*Math.sin(t);let y=radius*sign*(Math.cos(t)-1);p.push([x,y,z]);}
       }else{const t=frac;const dx=5.0*Math.sin(angle),dz=5.0*Math.cos(angle);for(let i=0;i<=num;i++){let f=i/num*t;p.push([-dx/2+dx*f,0,-dz/2+dz*f])}}
       // Disegna sempre la traiettoria completa, come guida: la parte brillante mostra la posizione raggiunta.
       let full=[];
       if(charged){let phys=physics(),ref=0.018;let radius=state.angle===0?0:Math.min(1.32,Math.max(.15,.77*Math.pow(phys.r/ref,.48)));let zSpan=Math.max(0,Math.min(6.6,4.8*Math.cos(angle)/Math.cos(Math.PI/3)));
-        for(let i=0;i<=300;i++){let t=6*Math.PI*i/300;full.push([radius*sign*Math.sin(t),radius*sign*(Math.cos(t)-1),-zSpan/2+zSpan*t/(6*Math.PI)])}
+        for(let i=0;i<=300;i++){let t=6*Math.PI*i/300;full.push([radius*Math.sin(t),radius*sign*(Math.cos(t)-1),-zSpan/2+zSpan*t/(6*Math.PI)])}
       }else{for(let i=0;i<=2;i++){let f=i/2,dx=5*Math.sin(angle),dz=5*Math.cos(angle);full.push([-dx/2+dx*f,0,-dz/2+dz*f])}}
       stroke3(full,charged?'rgba(106,234,242,.24)':'rgba(185,205,224,.24)',2.0,0,charged?[]:[7,7]);
       if(state.trails){if(p.length>2){stroke3(p,'rgba(68,199,234,.15)',10,13);stroke3(p,'#65e6ed',3.3,6)}}
@@ -649,19 +685,23 @@ body{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset
       const charged=state.charge!==0&&B0>0,s2=Math.sin(alpha)**2, trapped=charged&&s2*R>1.003&&state.angle>0;
       const sign=state.charge*state.dir||1;
       const baseR=charged?Math.min(.57,Math.max(.09,.30*state.v*Math.sin(alpha)/Math.max(.42,B0))):0;
+      // Nel cono di perdita la particella esce e NON rientra dal lato opposto.
+      // Riparte soltanto premendo Riparti o variando i parametri.
       let posAt=(t)=>{
         let z;
         if(trapped){let maxZ=3.1*Math.pow(Math.max(0,(1/s2-1)/(R-1)),.25);z=maxZ*Math.sin(t*.50)}
-        else{z=-3.3+((t*.75)%6.6+6.6)%6.6}
-        const br=bFactor(z),rho=baseR/Math.sqrt(br),gyro=t*9*sign;
-        return [rho*Math.cos(gyro),rho*Math.sin(gyro),z];
+        else{z=Math.min(3.9,Math.max(0,t*1.2))}
+        const br=bFactor(z),rho=baseR/Math.sqrt(br),gyro=t*9;
+        return [rho*Math.sin(gyro),sign*rho*(Math.cos(gyro)-1),z];
       };
       let phase=state.phase*state.v*.75,tail=[],len=trapped?2.7:1.45;
-      for(let i=0;i<=160;i++){let t=Math.max(0,phase-len)+len*i/160;tail.push(posAt(t))}
-      if(state.trails){stroke3(tail,'rgba(70,219,236,.18)',9,12);stroke3(tail,'#70eef4',2.8,5)}
-      let q=posAt(phase);particle(q,7.8,state.charge===0?'#abf7bd':state.charge<0?'#ffbf95':'#f1ffff');
+      const escapeTime=3.25,escaped=!trapped&&phase>=escapeTime;
+      for(let i=0;i<=160;i++){let t=Math.max(0,phase-len)+len*i/160;if(trapped||t<escapeTime)tail.push(posAt(t))}
+      if(state.trails&&tail.length>1){stroke3(tail,'rgba(70,219,236,.18)',9,12);stroke3(tail,'#70eef4',2.8,5)}
+      if(!escaped){let q=posAt(phase);particle(q,7.8,state.charge===0?'#abf7bd':state.charge<0?'#ffbf95':'#f1ffff')}
       c.fillStyle=trapped?'#aaf4d3':'#f4bca3';c.font='700 13px system-ui';
-      c.fillText(trapped?'↔ Rimbalza tra i due estremi':'→ Attraversa il cono di perdita',20,h-27);
+      c.fillText(trapped?'↔ Confinata · riflessa ai due estremi':escaped?'✕ NON CONFINATA · particella persa':'→ Cono di perdita · in uscita',20,h-27);
+      if(escaped){c.fillStyle='rgba(243,172,140,.9)';c.font='700 13px system-ui';c.fillText('Premi «Riparti» per seguire una nuova particella',20,h-49)}
     }
     function drawArrow(a,b,color){let pa=project(...a),pb=project(...b);ctx.strokeStyle=color;ctx.lineWidth=2.3;ctx.beginPath();ctx.moveTo(pa.x,pa.y);ctx.lineTo(pb.x,pb.y);ctx.stroke();let theta=Math.atan2(pb.y-pa.y,pb.x-pa.x);ctx.fillStyle=color;ctx.beginPath();ctx.moveTo(pb.x,pb.y);ctx.lineTo(pb.x-10*Math.cos(theta-.45),pb.y-10*Math.sin(theta-.45));ctx.lineTo(pb.x-10*Math.cos(theta+.45),pb.y-10*Math.sin(theta+.45));ctx.fill()}
         // Shared offline animation engine for experiments 01, 03, 04 and 05.
@@ -1941,7 +1981,9 @@ const plasmaExamplePhotos={"aurora":"data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAA
       detail.innerHTML=baseHeader(m)+`<div class="energy-chapter">
         <section class="panel energy-intro"><div><div class="mini-label">2025 · Un mondo che richiede energia</div><h2>Non serve solo a tenere accese le lampadine.</h2><p>Industria, mobilità, abitazioni e servizi richiedono grandi quantità di energia. Solo una parte viene utilizzata sotto forma di elettricità: molto serve direttamente per produrre calore o per muovere veicoli.</p></div><div class="energy-metrics"><div class="energy-metric"><b>15,7 Gtep</b><span>Domanda mondiale di energia</span><small>≈ 657 EJ di energia totale · Eni 2025</small></div><div class="energy-metric"><b>32.200 TWh</b><span>Elettricità generata nel mondo</span><small>2025 · Eni World Energy Review</small></div><div class="energy-metric"><b>≈ 20,8 TW</b><span>Potenza media equivalente</span><small>657 EJ distribuiti su un anno</small></div><div class="energy-metric"><b>467 EJ</b><span>Energia usata dai consumatori finali</span><small>2025 · IEA, concetto diverso dall’energia primaria</small></div></div></section>
         <section class="panel energy-section"><div class="energy-section-head"><div><div class="mini-label">01 / A cosa serve?</div><h2>Chi usa l'energia nel mondo?</h2><p>Quote indicative dei consumi energetici <strong>finali</strong> mondiali nel 2025. Clicca sui settori.</p></div></div><div class="sector-grid" id="energySectors"></div><div class="sector-rail" aria-hidden="true"><div style="width:38%;background:#74b8f5"></div><div style="width:28%;background:#a5d6e8"></div><div style="width:28%;background:#80d2af"></div><div style="width:6%;background:#cbbac7"></div></div><div class="sector-explain" id="energySectorText" aria-live="polite"></div></section>
-        <section class="panel energy-section"><div class="energy-section-head"><div><div class="mini-label">02 / Il mix energetico</div><h2>Da dove arriva l'energia?</h2><p>Le percentuali si riferiscono al <strong>mondo nel 2025</strong>. Scegli quale mix vuoi esaminare e poi clicca su una fonte.</p></div><div class="energy-mode-tabs" role="group" aria-label="Scegli il tipo di energia"><button type="button" data-energy-mode="electric" aria-pressed="true">Solo elettricità</button><button type="button" data-energy-mode="primary" aria-pressed="false">Energia totale</button></div></div><div class="energy-sharebar" id="energyShareBar" role="group" aria-label="Mix percentuale mondiale"></div><div class="energy-summary" id="energySummary"></div>
+        <section class="panel energy-section"><div class="energy-section-head"><div><div class="mini-label">02 / Il mix energetico</div><h2>Da dove arriva l'energia?</h2><p>Le percentuali si riferiscono al <strong>mondo nel 2025</strong>. Prima esplora il paniere energetico: scegli tra elettricità ed energia totale e osserva le diverse quote. La sfida quantitativa verrà dopo.</p></div><div class="energy-mode-tabs" role="group" aria-label="Scegli il tipo di energia"><button type="button" data-energy-mode="electric" aria-pressed="true">Solo elettricità</button><button type="button" data-energy-mode="primary" aria-pressed="false">Energia totale</button></div></div><div class="energy-mix-graphic" id="energyShareBar" role="group" aria-label="Mix percentuale mondiale"></div><div class="energy-summary" id="energySummary"></div>
+          <div class="energy-stage-switch"><div><div class="mini-label">03 / Il passo successivo</div><h3>Ora mettiamo le fonti alla prova</h3><p>Prima abbiamo visto il paniere energetico. Quando sei pronto, apri la sfida: <b>quanta energia deve produrre ciascuna fonte per ottenere lo stesso risultato?</b></p></div><button type="button" class="primary" id="energyStartChallenge" aria-expanded="false" aria-controls="energyChallenge">▶ Apri la sfida da 1 GW</button></div>
+          <div id="energyChallenge" class="energy-challenge-body" hidden>
           <div class="energy-ref" role="note">
             <div class="energy-ref-text">
               <strong>LA SFIDA · STESSA ENERGIA, FONTI DIVERSE</strong>
@@ -1957,8 +1999,8 @@ const plasmaExamplePhotos={"aurora":"data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAA
               <small>Energia prodotta nell'anno, non potenza istantanea.</small>
             </div>
           </div>
-          <div class="energy-sources" id="energySources"></div><div class="energy-detail" id="energyDetail" aria-live="polite"></div></section>
-        <section class="panel energy-section energy-quiz"><div><div class="mini-label">Domanda alla classe</div><h3>Un parco eolico da 1 GW installato produce 1 GW tutto l'anno?</h3><p>Chiedi ai ragazzi di fare una previsione, poi svela la spiegazione.</p></div><button class="ghost" id="energyReveal" type="button" aria-expanded="false">Mostra la risposta</button><div class="energy-quiz-result" id="energyQuizResult" aria-live="polite"></div></section>
+          <div class="energy-sources" id="energySources"></div><div class="energy-detail" id="energyDetail" aria-live="polite"></div></div></section>
+        <section class="panel energy-section energy-quiz" id="energyQuizPanel" hidden><div><div class="mini-label">Domanda alla classe</div><h3>Un parco eolico da 1 GW installato produce 1 GW tutto l'anno?</h3><p>Chiedi ai ragazzi di fare una previsione, poi svela la spiegazione.</p></div><button class="ghost" id="energyReveal" type="button" aria-expanded="false">Mostra la risposta</button><div class="energy-quiz-result" id="energyQuizResult" aria-live="polite"></div></section>
         <div class="energy-sources-notes"><b>Fonti:</b> quote mondiali 2025: <a href="https://www.eni.com/en-IT/strategic-vision/global-energy-scenarios/world-energy-review.html" target="_blank" rel="noopener">Eni, World Energy Review 2026</a>; consumi per settore: <a href="https://www.iea.org/reports/energy-efficiency-2026" target="_blank" rel="noopener">IEA, Energy Efficiency 2026</a>; ciclo dell'uranio: <a href="https://world-nuclear.org/information-library/nuclear-fuel-cycle/introduction/nuclear-fuel-cycle-overview" target="_blank" rel="noopener">World Nuclear Association</a>; combustibile D–T: <a href="https://www.iter.org/machine/supporting-systems/fuelling" target="_blank" rel="noopener">ITER</a>. Dati e stime incorporati nel file: la pagina funziona offline; i link alle fonti richiedono Internet.<br><b>Nota metodologica:</b> le percentuali dell'energia totale e dell'elettricità hanno denominatori diversi. Solare ed eolico sono aggregati nella quota primaria del 3%; «bioenergie e altre» è una categoria statistica aggregata. Gli esempi di 1 GW sono scenari didattici basati sulle ipotesi indicate: non sono confronti completi di costo, rendimento reale o impatto ambientale.</div>
       </div>`;
       wireBack();
@@ -1974,8 +2016,18 @@ const plasmaExamplePhotos={"aurora":"data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAA
       function updateEnergy(){
         detail.querySelectorAll('[data-energy-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.energyMode===mode)));
         const mix=mode==='electric'?[['coal',33],['gas',22],['oil',3],['nuclear',9],['hydro',13],['wind',9],['solar',8],['bio',3]]:[['oil',30],['coal',27],['gas',23],['bio',10],['nuclear',5],['hydro',2],['solar',3]];
-        detail.querySelector('#energyShareBar').innerHTML=mix.map(([k,v])=>`<button type="button" data-source="${k}" style="width:${v}%;background:${energySources[k].color}" title="${energySources[k].name}: ${v}%" aria-label="${energySources[k].name}: ${v}%"></button>`).join('');
-        detail.querySelector('#energySummary').textContent=mode==='electric'?'Produzione mondiale di elettricità nel 2025: carbone 33%, gas 22%, idroelettrico 13%, nucleare 9%, eolico 9%, solare 8%, petrolio 3%, bioenergie e altre 3%.':'Domanda mondiale di energia totale nel 2025: petrolio 30%, carbone 27%, gas 23%, biomasse e altre 10%, nucleare 5%, idroelettrico 2%, solare + eolico 3%. La fusione non contribuisce ancora.';
+        // V33: same percentages and proportional widths, with readable direct labels.
+        const mixNames={coal:'Carbone',gas:'Gas naturale',oil:'Petrolio',nuclear:'Nucleare',hydro:'Idroelettrico',wind:'Eolico',solar:mode==='primary'?'Solare + eolico':'Solare',bio:'Biomasse e altre'};
+        let cumulative=0;
+        const segments=mix.map(([k,v])=>{const center=cumulative+v/2;cumulative+=v;return {k,v,center,name:mixNames[k],color:energySources[k].color}});
+        const calloutPositions=mode==='primary'?{nuclear:55,hydro:73,solar:91}:{oil:56.5,bio:90};
+        const small=segments.filter(x=>x.v<8);
+        const lines=small.map(x=>`<path d="M ${10*calloutPositions[x.k]} 35 L ${10*calloutPositions[x.k]} 43 L ${10*x.center} 63 L ${10*x.center} 68" fill="none" stroke="${x.color}" stroke-width="1.7" vector-effect="non-scaling-stroke" stroke-linejoin="round"/>`).join('');
+        const callouts=small.map(x=>`<button type="button" class="energy-mix-callout" data-source="${x.k}" style="left:${calloutPositions[x.k]}%;--mix-color:${x.color}" aria-label="${x.name}: ${x.v}%">${x.name} <b>${x.v}%</b></button>`).join('');
+        const stack=segments.map(x=>`<button type="button" data-source="${x.k}" style="width:${x.v}%;background:${x.color}" title="${x.name}: ${x.v}%" aria-label="${x.name}: ${x.v}%" ${x.v<8?'tabindex="-1" aria-hidden="true"':''}>${x.v>=8?`<b>${x.v}%</b><span>${x.name}</span>`:''}</button>`).join('');
+        const mobile=segments.map(x=>`<button type="button" data-source="${x.k}" style="--mix-color:${x.color};--mix-width:${x.v}%" aria-label="${x.name}: ${x.v}%"><strong><i aria-hidden="true"></i>${x.name}</strong><b>${x.v}%</b><span class="energy-mix-track" aria-hidden="true"><span></span></span></button>`).join('');
+        detail.querySelector('#energyShareBar').innerHTML=`<div class="energy-mix-desktop"><div class="energy-mix-callouts"><svg viewBox="0 0 1000 68" preserveAspectRatio="none" aria-hidden="true">${lines}</svg>${callouts}</div><div class="energy-sharebar">${stack}</div></div><div class="energy-mix-mobile">${mobile}</div>`;
+        detail.querySelector('#energySummary').textContent=mode==='electric'?'Quote della produzione mondiale di elettricità nel 2025 · 100% complessivo. La fusione non contribuisce ancora.':'Quote della domanda mondiale di energia totale nel 2025 · 100% complessivo. Solare ed eolico sono aggregati; la fusione non contribuisce ancora.';
         detail.querySelector('#energySources').innerHTML=Object.entries(energySources).map(([k,s])=>`<button type="button" class="energy-source" data-source="${k}" aria-pressed="${k===chosen}" style="--accent:${s.color}">${energyArt(k,true)}<span><span class="src-label">${s.name}</span><span class="src-percent">${showShare(k)} ${mode==='electric'?'elettricità':'energia totale'}</span></span></button>`).join('');
         const s=energySources[chosen];
         const shareLabel=chosen==='fusion'?'0% · tecnologia non ancora commerciale':`${showShare(chosen)} del mix mondiale ${mode==='electric'?'di elettricità':'di energia totale'}`;
@@ -1984,6 +2036,16 @@ const plasmaExamplePhotos={"aurora":"data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAA
       detail.querySelector('#energyShareBar').addEventListener('click',e=>{const b=e.target.closest('[data-source]');if(b)selectSource(b.dataset.source)});
       detail.querySelector('#energySources').addEventListener('click',e=>{const b=e.target.closest('[data-source]');if(b)selectSource(b.dataset.source)});
       const reveal=detail.querySelector('#energyReveal');reveal.addEventListener('click',()=>{let on=reveal.getAttribute('aria-expanded')!=='true';reveal.setAttribute('aria-expanded',String(on));reveal.textContent=on?'Nascondi la risposta':'Mostra la risposta';detail.querySelector('#energyQuizResult').textContent=on?'No. La potenza installata è il massimo nominale raggiungibile in condizioni adatte. Il vento varia: con fattore di capacità del 35%, 1 GW installato produce mediamente circa 0,35 GW (3,07 TWh/anno). Per ottenere 8,76 TWh/anno servono circa 2,9 GW di potenza eolica installata.':''});
+      const startChallenge=detail.querySelector('#energyStartChallenge');
+      const challenge=detail.querySelector('#energyChallenge');
+      const quizPanel=detail.querySelector('#energyQuizPanel');
+      startChallenge.addEventListener('click',()=>{
+        const expanded=startChallenge.getAttribute('aria-expanded')!=='true';
+        startChallenge.setAttribute('aria-expanded',String(expanded));
+        startChallenge.textContent=expanded?'↑ Chiudi la sfida':'▶ Apri la sfida da 1 GW';
+        challenge.hidden=!expanded;quizPanel.hidden=!expanded;
+        if(expanded)challenge.scrollIntoView({block:'start',behavior:'smooth'});
+      });
       updateEnergy();
     }
 
@@ -2062,12 +2124,12 @@ const plasmaExamplePhotos={"aurora":"data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAA
           <div class="group"><div class="nu-control-title">Svela la sequenza</div><div id="nuSteps" style="display:grid;gap:8px"></div></div>
           <div class="group"><div class="nu-top-actions"><button class="primary" type="button" id="nuPlay">▶ Mostra la reazione</button><button class="ghost" type="button" id="nuReset">↺ Riparti</button></div><div class="hint">Procedi un passaggio alla volta oppure avvia la reazione con movimenti fluidi e rallentati.</div></div>
         </aside><div><section class="panel visual-panel"><div class="canvas-top"><span class="canvas-title"><span class="live-dot"></span> Dentro il nucleo</span><span class="canvas-top-note">Nucleoni e tempi schematici</span></div><div id="nuVisual" class="nu-visual"></div><div class="nu-visual-note" id="nuVisualNote"></div><div class="nu-inline-eq" id="nuReaction"></div></section><div class="data-row" style="margin-top:12px"><div class="stat"><small>Processo</small><strong id="nuProcess">Fissione</strong></div><div class="stat"><small>Energia tipica</small><strong id="nuEnergy">≈ 200 MeV</strong></div><div class="stat"><small>Risultato</small><strong id="nuResult">2 frammenti + n</strong></div></div></div></div>
+        <section class="panel nu-energy-panel" aria-labelledby="nuEnergyPanelTitle"><div class="mini-label">Fissione o fusione? Dipende dalla reazione selezionata</div><h3 id="nuEnergyPanelTitle">Dove va l’energia liberata?</h3><p class="nu-energy-hint">La ripartizione qui sotto cambia quando scegli fissione o fusione nell'animazione.</p><button type="button" class="primary" id="nuReveal" aria-expanded="false" aria-controls="nuRevealArea">Mostra dove va l’energia →</button><div class="nu-reveal-area" id="nuRevealArea" aria-live="polite"></div></section>
         <div class="nu-inquiry"><section class="panel"><div class="mini-label">Che cosa cambia?</div><h3>Fissione: una reazione a catena</h3><p>Un neutrone può provocare la divisione di un nucleo fissile; i neutroni liberati possono innescare altre fissioni. In un reattore la reazione a catena viene controllata.</p><p><b>Fusione:</b> unire nuclei positivi è difficile perché si respingono. Occorrono energie elevate e ha un ruolo fondamentale anche l’effetto tunnel quantistico.</p></section><section class="panel nu-class-question"><div class="mini-label">Domanda alla classe</div><h3>Quando si libera energia, i prodotti pesano…</h3><p>Consideriamo le masse a riposo di reagenti e prodotti e chiediamo agli studenti di fare un’ipotesi.</p><div class="nu-answers" role="group" aria-label="Quiz sulla massa dei prodotti"><button type="button" data-nu-answer="more" aria-pressed="false">Di più</button><button type="button" data-nu-answer="same" aria-pressed="false">Uguale</button><button type="button" data-nu-answer="less" aria-pressed="false">Un po' meno</button></div><div class="nu-quiz-feedback" id="nuQuizFeedback" aria-live="polite">Scegli una risposta per scoprirlo.</div></section></div>
-        <section class="panel nu-mass"><div class="mini-label">Il difetto di massa · Un esempio vero: D + T</div><h2>Una piccolissima differenza. Tantissima energia.</h2><p class="lede">Facciamo il confronto sulla reazione di fusione tra <b>deuterio e trizio</b>. Sommiamo le masse degli atomi di partenza e poi quelle dei prodotti: elio-4 e un neutrone. La differenza è minuscola, ma misurabile.</p>
+        <section class="panel nu-mass"><div class="mini-label">Il difetto di massa · Un esempio vero: D + T</div><h2>Una piccolissima differenza. Tantissima energia.</h2><p class="lede">Indipendentemente dalla reazione selezionata sopra, qui usiamo come esempio numerico fisso la <b>fusione tra deuterio e trizio</b>. Sommiamo le masse degli atomi di partenza e poi quelle dei prodotti: elio-4 e un neutrone. La differenza è minuscola, ma misurabile.</p>
           <div class="nu-mass-grid"><div class="nu-mass-card"><small>PRIMA · D + T</small><strong>5,030151 u</strong><span>Somma delle masse degli atomi iniziali</span><div class="nu-track"><div class="nu-track-fill" style="width:100%"></div></div></div><div class="nu-mass-card"><small>DOPO · He-4 + n</small><strong>5,011268 u</strong><span>Somma delle masse dei prodotti</span><div class="nu-track"><div class="nu-track-fill" style="width:99.6246%"></div><div class="nu-track-cut" aria-hidden="true"></div></div></div></div>
           <div class="nu-difference"><div><label>LA DIFFERENZA FRA LE DUE MASSE</label><b>Δm = 0,018883 u</b><p>Appena lo <strong>0,375%</strong> della massa iniziale. La piccola tacca gialla alla fine della barra indica questa differenza <b>in scala</b>.</p></div><div class="nu-delta-formula">E = Δm · c²<small>La massa a riposo diminuisce; l’energia totale si conserva.</small></div></div>
-          <div style="margin-top:15px"><button type="button" class="primary" id="nuReveal" aria-expanded="false">Mostra dove va l’energia →</button></div>
-          <div class="nu-reveal-area" id="nuRevealArea" aria-live="polite"><h3>≈ 17,6 MeV liberati da una sola reazione</h3><p>La maggior parte dell'energia è <b>energia cinetica dei prodotti</b>: circa 3,5 MeV al nucleo di elio (particella α), circa 14,1 MeV al neutrone. La differenza di massa non è «materia sparita»: i prodotti hanno una diversa energia di legame, e l’energia totale del sistema si conserva.</p><div class="nu-balance" aria-hidden="true"><span></span><span></span></div><div class="nu-balance-caption"><span>α: circa 20%</span><span>neutrone: circa 80%</span></div></div>
+
           <div class="nu-science-note">Una unità di massa atomica (u) vale circa 1,66 × 10⁻²⁷ kg. Per il confronto sono usate le masse degli atomi neutri di D, T ed He-4: gli elettroni si compensano nel bilancio. La figura mostra una reazione esotermica, non una perdita di energia totale. Le masse provengono da <a href="https://physics.nist.gov/cgi-bin/Compositions/stand_alone.pl" target="_blank" rel="noopener">NIST</a>; energia e ripartizione dei prodotti da <a href="https://www.iaea.org" target="_blank" rel="noopener">IAEA</a>. Collegamenti opzionali: la pagina funziona offline.</div>
         </section><div class="panel nu-next"><p><b>Il collegamento con la visita:</b> ora che sappiamo perché la fusione libera energia, vediamo perché serve un plasma caldissimo per far avvicinare i nuclei.</p><button class="ghost" type="button" id="nuGoPlasma">Vai a «Dalla materia al plasma» →</button></div>
       </div>`;
@@ -2085,9 +2147,14 @@ const plasmaExamplePhotos={"aurora":"data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAA
         detail.querySelector('#nuReaction').innerHTML=fusion?'D + T → He-4 + n + <span class="nu-eq-energy">17,6 MeV</span>':'U-235 + n → Ba-141 + Kr-92 + 3n + <span class="nu-eq-energy">≈ 200 MeV</span>';
         detail.querySelector('#nuControlHint').textContent=fusion?'Esempio: due isotopi dell’idrogeno, deuterio e trizio.':'Esempio: un neutrone viene assorbito dall’uranio-235.';
         detail.querySelector('#nuProcess').textContent=fusion?'Fusione':'Fissione';detail.querySelector('#nuEnergy').textContent=fusion?'17,6 MeV':'≈ 200 MeV';detail.querySelector('#nuResult').textContent=fusion?'He-4 + n':'2 frammenti + 3n';
+        const energyArea=detail.querySelector('#nuRevealArea');
+        energyArea.innerHTML=fusion
+          ? `<h3>Fusione D–T: 17,6 MeV</h3><p>Circa <b>3,5 MeV (20%)</b> vanno alla particella α (He-4), che essendo carica può riscaldare il plasma. Circa <b>14,1 MeV (80%)</b> vanno al neutrone, che lascia il confinamento magnetico e può depositare energia nel mantello di un futuro reattore.</p><div class="nu-balance" aria-hidden="true"><span style="width:20%"></span><span style="flex:1"></span></div><div class="nu-balance-caption"><span>Particella α · ~20%</span><span>Neutrone · ~80%</span></div>`
+          : `<h3>Fissione di U-235: circa 200 MeV</h3><p>La parte maggiore dell'energia (indicativamente <b>80–85%</b>) diventa <b>energia cinetica dei due frammenti di fissione</b>, che cedono rapidamente energia al combustibile e lo riscaldano. Il resto è distribuito fra neutroni, raggi gamma, decadimenti successivi e antineutrini (che quasi non depositano energia). Le quote dipendono anche dal canale di fissione e da cosa si include nel bilancio.</p><div class="nu-balance" aria-hidden="true"><span style="width:83%"></span><span style="flex:1"></span></div><div class="nu-balance-caption"><span>Frammenti · ~80–85%</span><span>Altri prodotti e radiazioni · restante</span></div>`;
+        detail.querySelector('#nuEnergyPanelTitle').textContent=fusion?'Dove va l’energia nella fusione?':'Dove va l’energia nella fissione?';
         detail.querySelector('#nuPlay').textContent=model.step===2?'▶ Rivedi la reazione':'▶ Mostra la reazione';
       }
-      detail.querySelectorAll('[data-nu-mode]').forEach(x=>x.addEventListener('click',()=>{stopNuclearTimer();model.mode=x.dataset.nuMode;model.step=0;render()}));
+      detail.querySelectorAll('[data-nu-mode]').forEach(x=>x.addEventListener('click',()=>{stopNuclearTimer();model.mode=x.dataset.nuMode;model.step=0;detail.querySelector('#nuReveal').setAttribute('aria-expanded','false');detail.querySelector('#nuReveal').textContent='Mostra dove va l’energia →';detail.querySelector('#nuRevealArea').classList.remove('active');render()}));
       detail.querySelector('#nuReset').addEventListener('click',()=>{stopNuclearTimer();model.step=0;render()});
       detail.querySelector('#nuPlay').addEventListener('click',()=>{stopNuclearTimer();model.step=0;render();const next=()=>{if(model.step>=2){stopNuclearTimer();return}model.step+=1;render();nuTimer=setTimeout(next,2480)};nuTimer=setTimeout(next,2280)});
       detail.querySelectorAll('[data-nu-answer]').forEach(x=>x.addEventListener('click',()=>{detail.querySelectorAll('[data-nu-answer]').forEach(q=>q.setAttribute('aria-pressed',String(q===x)));const right=x.dataset.nuAnswer==='less';detail.querySelector('#nuQuizFeedback').textContent=right?'Esatto! La massa totale a riposo dei prodotti è un po’ minore; la differenza diventa energia dei prodotti.':'Non proprio. Prova a pensare all’energia che esce: i prodotti hanno una massa a riposo leggermente minore.'}));
