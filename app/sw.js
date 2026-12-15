@@ -1,4 +1,4 @@
-const VERSION = 'fusion-lab-v2-v30-share';
+const VERSION = 'fusion-lab-v3-v31-share';
 const PREFIX = 'fusion-lab-';
 const BASE = new URL('./', self.location.href);
 const assets = ['./index.html','./manifest.webmanifest','./icon-180.png','./icon-192.png','./icon-512.png','./icon-maskable.png'];

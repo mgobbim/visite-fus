@@ -297,7 +297,40 @@
     .nbi-zoom-tail .nbi-zoom-caption{font-size:11px;color:#9ebccd;max-width:715px}
     @media(max-width:700px){.nbi-zoom{padding:16px 13px}.nbi-timeline span{font-size:9px;padding:6px 4px;min-height:38px}.nbi-zoom .nbi-replay{width:100%}.nbi-microscope{min-height:140px}}
 
-  </style>
+  
+/* V31 · Independent experiment guide: responsive details for site visitors and app readers. */
+.italy-chapter .italy-intro-note{margin-top:11px!important;color:#addfeb!important;font-size:13px!important}
+.italy-card[data-italy-project]{cursor:pointer;transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease;outline:0}
+.italy-card[data-italy-project]:hover,.italy-card[data-italy-project]:focus-visible{transform:translateY(-3px);border-color:rgba(98,230,236,.68);box-shadow:0 12px 30px rgba(0,0,0,.21)}
+.italy-card[data-italy-project]:focus-visible{outline:2px solid #62e6ec;outline-offset:3px}
+.italy-card-open{display:flex;align-items:center;justify-content:space-between;margin-top:18px;padding:12px 15px;border-radius:11px;border:1px solid rgba(98,230,236,.35);background:rgba(98,230,236,.085);font-size:13px;color:#b9f8ff;font-weight:850}
+.italy-card-open span:last-child{font-size:20px;line-height:1}
+.italy-detail-overlay[hidden]{display:none!important}
+.italy-detail-overlay{position:fixed;inset:0;z-index:1100;background:rgba(0,8,19,.83);backdrop-filter:blur(8px);display:flex;align-items:center;justify-content:center;padding:22px;overscroll-behavior:contain}
+.italy-detail-dialog{width:min(1020px,100%);max-height:min(92dvh,960px);overflow-y:auto;overscroll-behavior:contain;border:1px solid rgba(98,230,236,.34);border-radius:23px;background:linear-gradient(145deg,#10263d,#0c192c 77%);box-shadow:0 25px 100px rgba(0,0,0,.65);color:#eaf6ff;position:relative}
+.italy-detail-top{display:flex;justify-content:space-between;align-items:center;gap:15px;padding:25px 28px 17px}
+.italy-detail-eyebrow{font-size:11px;color:#91cadc;letter-spacing:.11em;font-weight:850}
+.italy-detail-top h2{font-size:clamp(26px,4vw,41px);letter-spacing:-.04em;margin:7px 0 0}
+.italy-detail-close{flex:none;border:1px solid rgba(180,217,231,.28);background:rgba(255,255,255,.07);color:#fff;border-radius:10px;padding:10px 15px;font-weight:780;cursor:pointer}
+.italy-detail-close:hover,.italy-detail-close:focus-visible{border-color:#62e6ec;background:rgba(98,230,236,.14)}
+.italy-detail-hero{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:22px;padding:0 28px 20px;align-items:center}
+.italy-detail-photo{margin:0;border:1px solid rgba(170,220,241,.15);border-radius:15px;background:#071627;overflow:hidden}
+.italy-detail-photo img{width:100%;height:315px;object-fit:contain;display:block;padding:10px}
+.italy-detail-photo figcaption{font-size:11px;color:#94b3c9;padding:0 14px 13px;line-height:1.55}
+.italy-detail-lead{font-size:18px;line-height:1.57;color:#e3f5ff;margin:0 0 15px;font-weight:650}
+.italy-detail-chips{display:flex;flex-wrap:wrap;gap:9px}
+.italy-detail-chips span{padding:9px 11px;background:rgba(98,230,236,.1);border:1px solid rgba(98,230,236,.24);border-radius:9px;color:#c5f9ff;font-size:12px;font-weight:750}
+.italy-detail-sections{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;padding:0 28px 16px}
+.italy-detail-section{background:rgba(95,160,197,.075);border:1px solid rgba(150,205,235,.16);border-radius:13px;padding:19px 21px}
+.italy-detail-section h3{margin:0 0 9px;color:#8eeaf0;font-size:16px}
+.italy-detail-section p{margin:0;font-size:14px;line-height:1.68;color:#c4d9e8}
+.italy-detail-foot{border-top:1px solid rgba(162,211,255,.17);padding:17px 28px 24px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.italy-detail-foot p{margin:0;flex:1;min-width:220px;color:#9eb8ce;font-size:12px;line-height:1.6}
+.italy-detail-foot a{color:#8cecf4;font-weight:700;font-size:13px}
+body.italy-detail-open{overflow:hidden}
+@media(max-width:720px){.italy-detail-overlay{padding:7px;align-items:center}.italy-detail-dialog{max-height:96dvh;border-radius:15px}.italy-detail-top{padding:17px 16px 13px}.italy-detail-top h2{font-size:27px}.italy-detail-close{padding:9px 11px;font-size:12px}.italy-detail-hero{grid-template-columns:1fr;padding:0 16px 14px;gap:14px}.italy-detail-photo img{height:225px}.italy-detail-lead{font-size:16px}.italy-detail-sections{grid-template-columns:1fr;padding:0 16px 14px}.italy-detail-section{padding:15px}.italy-detail-foot{padding:15px 16px}}
+
+</style>
 
 <link rel="manifest" href="./manifest.webmanifest">
 <link rel="apple-touch-icon" href="./icon-180.png">
@@ -385,7 +418,7 @@ body{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset
     document.querySelectorAll('[data-open]').forEach(el=>el.addEventListener('click',()=>showModule(+el.dataset.open)));
     document.getElementById('scroll-cards').addEventListener('click',()=>document.getElementById('experiments').scrollIntoView({behavior:'smooth'}));
     document.getElementById('fullscreen').addEventListener('click',()=>{if(document.fullscreenElement){document.exitFullscreen?.()}else{document.documentElement.requestFullscreen?.().catch(()=>toast('Schermo intero non supportato qui. Usa F11.'))}});
-    document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!document.fullscreenElement&&detail.classList.contains('active')&&!detail.querySelector('#plasmaPhotoModal:not([hidden])')&&!detail.querySelector('#iterPhotoModal:not([hidden])'))showHome();if(e.key===' '&&detail.classList.contains('active')&&document.activeElement?.tagName!=='BUTTON'&&document.activeElement?.tagName!=='INPUT'){e.preventDefault();togglePause()}});
+    document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!document.fullscreenElement&&detail.classList.contains('active')&&!detail.querySelector('#plasmaPhotoModal:not([hidden])')&&!detail.querySelector('#iterPhotoModal:not([hidden])')&&!detail.querySelector('#italyDetailOverlay:not([hidden])'))showHome();if(e.key===' '&&detail.classList.contains('active')&&document.activeElement?.tagName!=='BUTTON'&&document.activeElement?.tagName!=='INPUT'){e.preventDefault();togglePause()}});
     window.addEventListener('hashchange',()=>{let m=location.hash.match(/^#esperimento-(\d)$/);if(m)showModule(+m[1],true);else showHome(true)});
     let toastTimer;function toast(message){const el=document.getElementById('snackbar');el.textContent=message;el.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove('show'),2400)}
     function switchView(showDetail){home.classList.toggle('active',!showDetail);detail.classList.toggle('active',showDetail);window.scrollTo({top:0,behavior:'instant'})}
@@ -1167,17 +1200,84 @@ const plasmaExamplePhotos={"aurora":"data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAA
       </div>`;wireBack();wireIterInteractions();
     }
 
+
+    // V31: rich information panels for the four Italian facilities.
+    function wireItalyDetails(){
+      const entries={
+        rfx:{title:'RFX-mod2',place:'PADOVA · CONSORZIO RFX',image:newImages.rfx,
+          caption:'Fotografia storica dell’esperimento RFX-mod, precedente all’upgrade RFX-mod2.',
+          lead:'Un laboratorio per studiare la stabilità del plasma e il confinamento magnetico in una configurazione alternativa al tokamak.',
+          chips:['Reversed Field Pinch (RFP)','Macchina toroidale','Fisica e controllo MHD'],
+          sections:[['A cosa serve','Studiare come confinare un plasma molto caldo e come controllarne le instabilità magnetoidrodinamiche. RFX-mod2 permette di approfondire la fisica della configurazione RFP e di esplorarne il potenziale per la ricerca sulla fusione.'],['Come funziona','Nel Reversed Field Pinch una parte importante del campo magnetico è generata dalla corrente che circola nel plasma; la componente toroidale del campo cambia segno vicino al bordo. Una rete di sensori e bobine permette di studiare e controllare le perturbazioni.'],['Che cosa cambia con RFX-mod2','L’upgrade avvicina la struttura conduttrice stabilizzante al plasma e rinnova componenti interni, per ridurre gli effetti delle perturbazioni e migliorare le condizioni di confinamento.'],['Perché è importante','La ricerca su RFP, instabilità, interazione plasma-parete e controllo attivo contribuisce alla comprensione generale dei plasmi magnetizzati, anche oltre questa specifica configurazione.']],
+          source:'https://www.igi.cnr.it/benvenuti-su-rfx-mod2/'},
+        spider:{title:'SPIDER',place:'PADOVA · NEUTRAL BEAM TEST FACILITY',image:newImages.spider,
+          caption:'Rendering della struttura SPIDER tratto dal materiale delle visite; immagine illustrativa.',
+          lead:'La sorgente sperimentale di ioni negativi di grandi dimensioni che prepara la tecnologia necessaria ai fasci neutri di ITER.',
+          chips:['Sorgente RF','Ioni negativi H⁻ / D⁻','Energia fino a 100 keV (progetto)'],
+          sections:[['A cosa serve','Verificare su scala ITER la produzione, l’estrazione e l’accelerazione di fasci di ioni negativi di idrogeno e deuterio: un passaggio indispensabile per i sistemi di riscaldamento NBI.'],['Come funziona','Una scarica a radiofrequenza produce il plasma nella sorgente. Opportuni processi formano ioni negativi, che vengono estratti e accelerati attraverso griglie elettrostatiche. I diagnostici ne misurano intensità, uniformità e qualità.'],['Quali prestazioni si cercano','Il sistema è progettato per raggiungere fasci estesi e uniformi, stabili per tempi lunghi, con energia dell’ordine di 100 keV. SPIDER studia la sorgente: non è un iniettore completo da 1 MeV.'],['Perché è importante','ITER richiede fasci molto intensi, affidabili e di lunga durata. Sperimentare la sorgente separatamente permette di individuare e correggere difficoltà tecniche prima dell’impiego nell’iniettore integrato.']],
+          source:'https://www.iter.org/project/iter-neutral-beam-test-facility'},
+        mitica:{title:'MITICA',place:'PADOVA · NEUTRAL BEAM TEST FACILITY',image:newImages.mitica,
+          caption:'Rendering tecnico storico dell’iniettore MITICA dal materiale delle visite.',
+          lead:'Un prototipo a grandezza reale del sistema di iniezione di atomi neutri energetici destinato al riscaldamento del plasma di ITER.',
+          chips:['Prototipo NBI integrato','Ioni accelerati fino a 1 MeV','Fascio neutro: progetto ITER'],
+          sections:[['A cosa serve','Verificare insieme sorgente, acceleratore, neutralizzatore, gestione dei fasci residui e diagnostiche, nelle condizioni di funzionamento previste per un iniettore di riscaldamento di ITER.'],['Come funziona','La sorgente produce ioni negativi di deuterio, accelerati elettrostaticamente fino a circa 1 MeV. Nel neutralizzatore una parte diventa atomi neutri veloci, che possono attraversare il campo magnetico e penetrare nel plasma.'],['Che cosa viene misurato','Energia e distribuzione del fascio, efficienza di neutralizzazione, potenza, perdite, carichi termici e prestazioni dei sistemi ad alta tensione, vuoto e raffreddamento. Il progetto mira a una potenza di fascio neutro nell’ordine di 16,5 MW.'],['Perché è importante','Gli iniettori NBI di ITER devono trasferire molta energia al plasma in modo affidabile. MITICA consente di collaudare l’intera catena tecnologica prima dell’utilizzo su ITER.']],
+          source:'https://www.iter.org/project/iter-neutral-beam-test-facility'},
+        dtt:{title:'DTT',place:'FRASCATI · ENEA / DTT',image:newImages.dtt,
+          caption:'Rendering storico del tokamak DTT da materiale illustrativo; non è una fotografia dell’impianto completato.',
+          lead:'Il Divertor Tokamak Test è progettato per affrontare una delle sfide più difficili della fusione: smaltire il calore e le particelle che escono dal plasma.',
+          chips:['Tokamak sperimentale','In costruzione a Frascati','Fisica del bordo e divertore'],
+          sections:[['A cosa serve','Studiare configurazioni magnetiche e materiali per gestire l’elevato flusso di calore e particelle nelle zone di contatto controllato fra plasma e pareti.'],['Come funziona','È un tokamak: campi magnetici e corrente di plasma realizzano il confinamento toroidale. Il divertore convoglia parte delle particelle e della potenza verso superfici appositamente progettate.'],['Che cosa si sperimenta','Geometrie di divertore convenzionali e avanzate, controllo del plasma al bordo, distribuzione dei carichi termici, materiali e componenti esposti a condizioni severe.'],['Perché è importante','Un futuro impianto a fusione dovrà funzionare a lungo senza danneggiare le proprie superfici interne. Le conoscenze prodotte da DTT contribuiranno a risolvere questo problema, distinto dalla sola produzione di energia nel plasma.']],
+          source:'https://dtt-project.it/'}
+      };
+      const overlay=detail.querySelector('#italyDetailOverlay');
+      const dialog=overlay.querySelector('.italy-detail-dialog');
+      let previousFocus=null;
+      const close=()=>{if(overlay.hidden)return;overlay.hidden=true;document.body.classList.remove('italy-detail-open');previousFocus?.focus?.()};
+      const open=(key)=>{const entry=entries[key];if(!entry)return;previousFocus=document.activeElement;
+        detail.querySelector('#italyDetailTitle').textContent=entry.title;
+        detail.querySelector('#italyDetailPlace').textContent=entry.place;
+        detail.querySelector('#italyDetailImg').src=entry.image;
+        detail.querySelector('#italyDetailImg').alt='Immagine illustrativa di '+entry.title;
+        detail.querySelector('#italyDetailCaption').textContent=entry.caption;
+        detail.querySelector('#italyDetailLead').textContent=entry.lead;
+        detail.querySelector('#italyDetailChips').innerHTML=entry.chips.map(c=>'<span>'+c+'</span>').join('');
+        detail.querySelector('#italyDetailSections').innerHTML=entry.sections.map(([t,p])=>'<section class="italy-detail-section"><h3>'+t+'</h3><p>'+p+'</p></section>').join('');
+        detail.querySelector('#italyDetailSource').href=entry.source;
+        overlay.hidden=false;document.body.classList.add('italy-detail-open');dialog.scrollTop=0;detail.querySelector('#italyDetailClose').focus();
+      };
+      detail.querySelectorAll('[data-italy-project]').forEach(card=>{
+        card.addEventListener('click',()=>open(card.dataset.italyProject));
+        card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open(card.dataset.italyProject)}});
+      });
+      detail.querySelector('#italyDetailClose').addEventListener('click',close);
+      overlay.addEventListener('click',e=>{if(e.target===overlay)close()});
+      overlay.addEventListener('keydown',e=>{if(e.key==='Escape'){e.preventDefault();e.stopPropagation();close()}
+        if(e.key==='Tab'){const focusable=[...dialog.querySelectorAll('button,a[href]')];const first=focusable[0],last=focusable[focusable.length-1];if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}}
+      });
+      // When the main chapter changes, its overlay disappears with the chapter.
+      document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!overlay.hidden){e.preventDefault();e.stopImmediatePropagation();close()}},true);
+    }
+
     function renderItaly(m){detail.innerHTML=baseHeader(m)+`<div class="italy-chapter">
-      <div class="italy-intro panel"><div><div class="mini-label">DALLA FISICA ALLA RICERCA ITALIANA</div><h2>Quattro progetti, un obiettivo comune</h2><p>In Italia la ricerca sulla fusione affronta problemi diversi: <b>confinare e controllare il plasma</b>, <b>riscaldarlo</b> e <b>gestire il calore</b> nelle macchine future. Tre delle strutture qui presentate sono proprio a Padova, nel laboratorio che stiamo per visitare.</p></div><div class="italy-map-note">PADOVA <span>RFX-mod2 · SPIDER · MITICA</span><small>FRASCATI · DTT</small></div></div>
+      <div class="italy-intro panel"><div><div class="mini-label">DALLA FISICA ALLA RICERCA ITALIANA</div><h2>Quattro progetti, un obiettivo comune</h2><p>In Italia la ricerca sulla fusione affronta problemi diversi: <b>confinare e controllare il plasma</b>, <b>riscaldarlo</b> e <b>gestire il calore</b> nelle macchine future. Tre delle strutture qui presentate sono proprio a Padova, nel laboratorio che stiamo per visitare.</p><p class="italy-intro-note">Seleziona un esperimento per aprire una scheda con immagini, funzionamento e obiettivi: utile anche per esplorare il sito in autonomia.</p></div><div class="italy-map-note">PADOVA <span>RFX-mod2 · SPIDER · MITICA</span><small>FRASCATI · DTT</small></div></div>
       <div class="italy-cards">
-        <article class="italy-card panel"><div class="italy-card-media"><img src="${newImages.rfx}" alt="Fotografia storica della macchina RFX-mod a Padova"/><span>PADOVA · CONSORZIO RFX</span></div><div class="italy-card-body"><div class="italy-status">MACCHINA IN UPGRADE</div><h3>RFX-mod → RFX-mod2</h3><h4>Confinare e controllare il plasma</h4><p>Studia il confinamento magnetico in configurazione <b>Reversed Field Pinch</b> e il controllo delle perturbazioni magnetiche, per comprendere e migliorare le prestazioni del plasma.</p><div class="italy-target"><b>Obiettivo</b><span>Ridurre le perturbazioni e migliorare il confinamento grazie alla nuova configurazione meccanica, con la scocca conduttrice più vicina al plasma.</span></div><div class="italy-visit">NELLA VISITA · Modellino e vecchia camera; R5 montaggio, macchina e diagnostiche; R6 poloidale.</div></div></article>
-        <article class="italy-card panel"><div class="italy-card-media"><img src="${newImages.spider}" alt="Rendering storico del sistema SPIDER in scala reale, dalle slide per le visite"/><span>PADOVA · NEUTRAL BEAM TEST FACILITY</span></div><div class="italy-card-body"><div class="italy-status">SORGENTE DI IONI NEGATIVI</div><h3>SPIDER</h3><h4>Produrre il fascio di partenza</h4><p>È una sorgente di grandi dimensioni per produrre e accelerare <b>ioni negativi di idrogeno e deuterio</b>. È il primo passo per ottenere fasci neutri molto energetici per ITER.</p><div class="italy-target"><b>Obiettivo</b><span>Verificare estrazione, uniformità, stabilità e durata del fascio, raggiungendo i requisiti della sorgente di ITER. Scala di accelerazione: <b>100 kV</b>.</span></div><div class="italy-visit">NELLA VISITA · Osserviamo sorgente, camera, alimentazioni e sistemi di servizio.</div></div></article>
-        <article class="italy-card panel"><div class="italy-card-media"><img src="${newImages.mitica}" alt="Rendering tecnico storico dell'iniettore MITICA a Padova"/><span>PADOVA · NEUTRAL BEAM TEST FACILITY</span></div><div class="italy-card-body"><div class="italy-status">PROTOTIPO IN ASSEMBLAGGIO</div><h3>MITICA</h3><h4>Accelerare, neutralizzare e iniettare</h4><p>Riproduce a grandezza reale l'iniettore di fasci neutri per ITER: dagli ioni negativi estratti dalla sorgente fino al fascio di atomi neutri ad alta energia.</p><div class="italy-target"><b>Obiettivo</b><span>Provare <b>1 MeV</b> di energia del fascio e una potenza nominale di circa <b>16,5 MW</b>, insieme a neutralizzatore, sistemi ad alta tensione e calorimetro.</span></div><div class="italy-visit">NELLA VISITA · Scopriamo perché servono due grandi impianti distinti, SPIDER e MITICA.</div></div></article>
-        <article class="italy-card panel"><div class="italy-card-media"><img src="${newImages.dtt}" alt="Rendering storico del tokamak DTT di Frascati"/><span>FRASCATI · ENEA / DTT</span></div><div class="italy-card-body"><div class="italy-status">TOKAMAK IN COSTRUZIONE</div><h3>DTT</h3><h4>Gestire l'energia che esce dal plasma</h4><p>Il <b>Divertor Tokamak Test</b> è progettato per studiare lo scarico di calore e particelle dal plasma: una delle maggiori sfide per i futuri reattori a fusione.</p><div class="italy-target"><b>Obiettivo</b><span>Testare configurazioni magnetiche e soluzioni di <b>divertore</b> in condizioni di forti carichi termici, utili per ITER e per i futuri impianti a fusione.</span></div><div class="italy-visit">COLLEGAMENTO · Si trova a Frascati e non fa parte del percorso di visita a Padova.</div></div></article>
+        <article class="italy-card panel" role="button" tabindex="0" data-italy-project="rfx" aria-label="Apri la scheda approfondita di RFX-mod2"><div class="italy-card-media"><img src="${newImages.rfx}" alt="Fotografia storica della macchina RFX-mod a Padova"/><span>PADOVA · CONSORZIO RFX</span></div><div class="italy-card-body"><div class="italy-status">MACCHINA IN UPGRADE</div><h3>RFX-mod → RFX-mod2</h3><h4>Confinare e controllare il plasma</h4><p>Studia il confinamento magnetico in configurazione <b>Reversed Field Pinch</b> e il controllo delle perturbazioni magnetiche, per comprendere e migliorare le prestazioni del plasma.</p><div class="italy-target"><b>Obiettivo</b><span>Ridurre le perturbazioni e migliorare il confinamento grazie alla nuova configurazione meccanica, con la scocca conduttrice più vicina al plasma.</span></div><div class="italy-visit">NELLA VISITA · Modellino e vecchia camera; R5 montaggio, macchina e diagnostiche; R6 poloidale.</div><div class="italy-card-open"><span>Scopri l’esperimento</span><span aria-hidden="true">↗</span></div></div></article>
+        <article class="italy-card panel" role="button" tabindex="0" data-italy-project="spider" aria-label="Apri la scheda approfondita di SPIDER"><div class="italy-card-media"><img src="${newImages.spider}" alt="Rendering storico del sistema SPIDER in scala reale, dalle slide per le visite"/><span>PADOVA · NEUTRAL BEAM TEST FACILITY</span></div><div class="italy-card-body"><div class="italy-status">SORGENTE DI IONI NEGATIVI</div><h3>SPIDER</h3><h4>Produrre il fascio di partenza</h4><p>È una sorgente di grandi dimensioni per produrre e accelerare <b>ioni negativi di idrogeno e deuterio</b>. È il primo passo per ottenere fasci neutri molto energetici per ITER.</p><div class="italy-target"><b>Obiettivo</b><span>Verificare estrazione, uniformità, stabilità e durata del fascio, raggiungendo i requisiti della sorgente di ITER. Scala di accelerazione: <b>100 kV</b>.</span></div><div class="italy-visit">NELLA VISITA · Osserviamo sorgente, camera, alimentazioni e sistemi di servizio.</div><div class="italy-card-open"><span>Scopri l’esperimento</span><span aria-hidden="true">↗</span></div></div></article>
+        <article class="italy-card panel" role="button" tabindex="0" data-italy-project="mitica" aria-label="Apri la scheda approfondita di MITICA"><div class="italy-card-media"><img src="${newImages.mitica}" alt="Rendering tecnico storico dell'iniettore MITICA a Padova"/><span>PADOVA · NEUTRAL BEAM TEST FACILITY</span></div><div class="italy-card-body"><div class="italy-status">PROTOTIPO IN ASSEMBLAGGIO</div><h3>MITICA</h3><h4>Accelerare, neutralizzare e iniettare</h4><p>Riproduce a grandezza reale l'iniettore di fasci neutri per ITER: dagli ioni negativi estratti dalla sorgente fino al fascio di atomi neutri ad alta energia.</p><div class="italy-target"><b>Obiettivo</b><span>Provare <b>1 MeV</b> di energia del fascio e una potenza nominale di circa <b>16,5 MW</b>, insieme a neutralizzatore, sistemi ad alta tensione e calorimetro.</span></div><div class="italy-visit">NELLA VISITA · Scopriamo perché servono due grandi impianti distinti, SPIDER e MITICA.</div><div class="italy-card-open"><span>Scopri l’esperimento</span><span aria-hidden="true">↗</span></div></div></article>
+        <article class="italy-card panel" role="button" tabindex="0" data-italy-project="dtt" aria-label="Apri la scheda approfondita di DTT"><div class="italy-card-media"><img src="${newImages.dtt}" alt="Rendering storico del tokamak DTT di Frascati"/><span>FRASCATI · ENEA / DTT</span></div><div class="italy-card-body"><div class="italy-status">TOKAMAK IN COSTRUZIONE</div><h3>DTT</h3><h4>Gestire l'energia che esce dal plasma</h4><p>Il <b>Divertor Tokamak Test</b> è progettato per studiare lo scarico di calore e particelle dal plasma: una delle maggiori sfide per i futuri reattori a fusione.</p><div class="italy-target"><b>Obiettivo</b><span>Testare configurazioni magnetiche e soluzioni di <b>divertore</b> in condizioni di forti carichi termici, utili per ITER e per i futuri impianti a fusione.</span></div><div class="italy-visit">COLLEGAMENTO · Si trova a Frascati e non fa parte del percorso di visita a Padova.</div><div class="italy-card-open"><span>Scopri l’esperimento</span><span aria-hidden="true">↗</span></div></div></article>
+      </div>
+
+      <div class="italy-detail-overlay" id="italyDetailOverlay" hidden role="presentation">
+        <section class="italy-detail-dialog" role="dialog" aria-modal="true" aria-labelledby="italyDetailTitle" tabindex="-1">
+          <div class="italy-detail-top"><div><div class="italy-detail-eyebrow" id="italyDetailPlace"></div><h2 id="italyDetailTitle"></h2></div><button type="button" class="italy-detail-close" id="italyDetailClose" aria-label="Chiudi la scheda">✕ Chiudi</button></div>
+          <div class="italy-detail-hero"><figure class="italy-detail-photo"><img id="italyDetailImg" alt=""><figcaption id="italyDetailCaption"></figcaption></figure><div><p class="italy-detail-lead" id="italyDetailLead"></p><div class="italy-detail-chips" id="italyDetailChips"></div></div></div>
+          <div class="italy-detail-sections" id="italyDetailSections"></div>
+          <div class="italy-detail-foot"><p>Informazioni divulgative di sintesi. La fotografia o il rendering possono mostrare una fase precedente dell'impianto.</p><a id="italyDetailSource" href="#" target="_blank" rel="noopener noreferrer">Sito ufficiale del progetto ↗</a></div>
+        </section>
       </div>
       <section class="italy-finale panel"><div class="mini-label">ORA SI VA IN LABORATORIO</div><h2>Dalla spiegazione alle macchine vere</h2><p>Abbiamo visto come si produce l'energia di fusione, come si confina il plasma e come lo si riscalda. Adesso possiamo vedere <b>dove si studiano davvero questi problemi</b>.</p><div class="italy-route"><span>SPIDER</span><i>→</i><span>MITICA</span><i>→</i><span>RFX-mod2</span></div><p class="italy-route-note">A RFX-mod2 proseguiremo con il modellino, la sala montaggio, le diagnostiche in R5 e i sistemi della sala poloidale R6.</p></section>
       <p class="italy-credits">Immagini storiche e rendering tecnici dalla presentazione per le visite (2024); non rappresentano necessariamente lo stato attuale dell'assemblaggio. Informazioni e obiettivi: <a href="https://www.igi.cnr.it/benvenuti-su-rfx-mod2/" target="_blank" rel="noopener">RFX-mod2</a> · <a href="https://www.iter.org/project/iter-neutral-beam-test-facility" target="_blank" rel="noopener">SPIDER e MITICA</a> · <a href="https://www.dtt-project.it/" target="_blank" rel="noopener">DTT</a>. Testi incorporati offline; i link alle fonti richiedono Internet.</p>
-      </div>`;wireBack()}
+      </div>`;wireBack();wireItalyDetails()}
     function renderTorus(m){
       const controls=`<div class="group"><div class="form-label"><label for="twistSlider">Avvolgimento poloidale</label><output id="twistOutput">0,0</output></div><input id="twistSlider" type="range" min="0" max="1.5" step="0.1" value="0"><div class="hint">Giri poloidali per giro toroidale, a scopo illustrativo: non è una relazione quantitativa con Iₚ.</div></div>
         <div class="group"><div class="form-label"><label for="torusSpeed">Velocità dell'animazione</label><output id="torusSpeedValue">1,0×</output></div><input id="torusSpeed" type="range" min="0.3" max="2" step="0.1" value="1"></div>
